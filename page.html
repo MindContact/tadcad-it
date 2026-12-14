@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="{{url}}">
+  <link rel="alternate" hreflang="it" href="{{url_it}}">
+  <link rel="alternate" hreflang="en" href="{{url_en}}">
+  <link rel="alternate" hreflang="x-default" href="{{url_it}}">
+  <meta property="og:site_name" content="{{name}}">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:locale:alternate" content="{{og_locale_other}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{og_alt}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{schema}}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="{{base}}favicon.svg">
+  <link rel="stylesheet" href="{{base}}assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('tad.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="{{base}}assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="{{name}}">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M8 24V8h16v16h-6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M8 24h4a6 6 0 0 0 6-6" fill="none" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        {{name}}
+      </a>
+      <nav class="nav" aria-label="{{nav_label}}">
+        <a href="#offer" data-offer hidden>{{nav_offer}}</a>
+        <a href="#outputs">{{nav_outputs}}</a>
+        <a href="#how">{{nav_how}}</a>
+        <a href="#features">{{nav_features}}</a>
+        <a href="#contact">{{nav_contact}}</a>
+      </nav>
+      <p class="lang">{{lang_switch}}</p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="{{theme_to_dark}}" data-to-light="{{theme_to_light}}">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>{{cta_app}}</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">{{eyebrow}}</p>
+        <h1 id="claim" data-claims="{{claims}}">{{h1}}</h1>
+        <p class="lead">{{lead}}</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>{{cta_app}}</a>
+          <a class="button ghost" href="#contact">{{cta_contact}}</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>{{demo_text_title}}</span></p>
+            <pre class="code">{{code}}</pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>{{demo_schema_title}}</span></p>
+            <div class="sheet">
+              <img src="{{base}}assets/plan-{{lang}}.svg" width="{{demo_width}}" height="{{demo_height}}" alt="{{demo_alt}}">
+            </div>
+            <p class="notice"><code>{{notice_where}}</code>{{notice}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
+    <section id="offer" data-offer hidden>
+      <div class="wrap">
+        <h2>{{offer_h2}}</h2>
+        <p class="sub">{{offer_sub}}</p>
+        <div class="offer">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
+            <p class="offer-tag">{{offer_founders_tag}}</p>
+            <h3 data-offer-text="{{offer_founders_title}}"></h3>
+            <p data-offer-text="{{offer_founders_text}}"></p>
+            <p data-offer-text="{{offer_founders_limits}}" data-offer-if="maxProjects" hidden></p>
+            <p data-offer-text="{{offer_founders_tshirt}}" data-offer-if="tshirt" hidden></p>
+            <div class="seats">
+              <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
+              <p data-offer-text="{{offer_seats}}"></p>
+            </div>
+            <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">{{offer_cta}}</a></p>
+          </article>
+          <article class="offer-card" data-offer-part="referral" hidden>
+            <p class="offer-tag">{{offer_referral_tag}}</p>
+            <h3 data-offer-text="{{offer_referral_title}}"></h3>
+            <p data-offer-text="{{offer_referral_text}}"></p>
+          </article>
+        </div>
+        <!-- About the months earned by inviting: said only once invitations have started. -->
+        <p class="caution" data-offer-if="active" hidden>{{offer_note}}</p>
+      </div>
+    </section>
+
+    <section id="outputs">
+      <div class="wrap">
+        <h2>{{outputs_h2}}</h2>
+        <p class="sub">{{outputs_sub}}</p>
+        <div class="outputs">
+          <ul class="output-list">
+{{outputs}}
+          </ul>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>{{output_title}}</span></p>
+            <div class="sheet">
+{{output_images}}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>{{how_h2}}</h2>
+        <p class="sub">{{how_sub}}</p>
+        <ol class="steps">
+{{steps}}
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>{{features_h2}}</h2>
+        <p class="sub">{{features_sub}}</p>
+        <ul class="groups">
+{{groups}}
+        </ul>
+      </div>
+    </section>
+
+    <section id="sign">
+      <div class="wrap">
+        <h2>{{sign_h2}}</h2>
+        <p class="caution">{{caution}}</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>{{faq_h2}}</h2>
+        <div class="faq">
+{{faq}}
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>{{contact_h2}}</h2>
+        <p class="sub">{{contact_sub}}</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="{{lang}}"
+          data-label-name="{{label_name}}"
+          data-label-email="{{label_email}}"
+          data-label-message="{{label_message}}"
+          data-label-button="{{label_button}}"
+        ></div>
+        <noscript><p>{{noscript}}</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="app-soon" aria-labelledby="app-soon-title">
+    <h2 id="app-soon-title">{{app_soon_title}}</h2>
+    <p>{{app_soon_text}}</p>
+    <form method="dialog"><button class="button small">{{app_soon_close}}</button></form>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <p>{{footer_owner}}</p>
+      <p>{{footer_tracking}}</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

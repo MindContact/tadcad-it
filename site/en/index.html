@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TAD — Write the home: plan, lists and PDF come from the text</title>
+  <meta name="description" content="Text-driven CAD for interiors and furnishing: one line per room, door or item and you get the plan to scale, the areas, the list of items and the PDF with your title block.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://tadcad.it/en/">
+  <link rel="alternate" hreflang="it" href="https://tadcad.it/">
+  <link rel="alternate" hreflang="en" href="https://tadcad.it/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tadcad.it/">
+  <meta property="og:site_name" content="TAD">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Write the home. The plan draws itself.">
+  <meta property="og:description" content="Text-driven CAD for interiors and furnishing: one line per room, door or item and you get the plan to scale, the areas, the list of items and the PDF with your title block.">
+  <meta property="og:url" content="https://tadcad.it/en/">
+  <meta property="og:image" content="https://tadcad.it/assets/og-en.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TAD: the text of a flat and the plan to scale that comes out of it">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mindcontact.net/#organization", "name": "MindContact", "url": "https://mindcontact.net/"}, {"@type": "WebSite", "@id": "https://tadcad.it/#website", "url": "https://tadcad.it/", "name": "TAD", "inLanguage": ["it", "en"], "publisher": {"@id": "https://mindcontact.net/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://tadcad.it/#software", "name": "TAD", "url": "https://tadcad.it/en/", "description": "TAD (Text-Aided Design) is a text-driven CAD for interiors and furnishing: the rooms are described one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items, the PDF with title block and a set of indicative notices.", "applicationCategory": "DesignApplication", "applicationSubCategory": "Interior design CAD", "operatingSystem": "Web", "inLanguage": ["it", "en"], "image": "https://tadcad.it/assets/og-en.png", "featureList": ["Plan to scale", "Rooms and openings", "List of items", "PDF with title block"], "publisher": {"@id": "https://mindcontact.net/#organization"}}, {"@type": "FAQPage", "@id": "https://tadcad.it/en/#faq", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is TAD?", "acceptedAnswer": {"@type": "Answer", "text": "TAD (Text-Aided Design) is a text-driven CAD, deliberately simple, for interiors and furnishing. You describe the rooms one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items and the PDF with your title block."}}, {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians."}}, {"@type": "Question", "name": "Does TAD verify that the design complies with the rules?", "acceptedAnswer": {"@type": "Answer", "text": "No. TAD's checks are indicative: they flag slips such as overlapping items or doors that cannot open, and replace neither a survey, nor a designer, nor the verifications required by the rules."}}, {"@type": "Question", "name": "Do I have to install anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. TAD is used from the browser, on computers and tablets, with your own account. Who wants can install it as an app from the browser."}}, {"@type": "Question", "name": "Do I have to write everything by hand?", "acceptedAnswer": {"@type": "Answer", "text": "No. Items, doors and windows can also be moved with the mouse, by dragging them on the plan: TAD rewrites the line for you and the text stays the only source of the project. Rooms and sizes are written."}}, {"@type": "Question", "name": "Can I design a home on several floors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One line opens each floor and the rooms that follow belong to it: each floor has its own plan and its own sheet in the PDF, and the lists say which floor each room is on."}}, {"@type": "Question", "name": "Can my AI assistant help me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. TAD has an MCP server: you connect your assistant (Claude and the other MCP clients) with a personal token you make and withdraw from the profile. The assistant reads the guide to the language, writes and checks the project with you, draws the plan and saves it among your projects, with your role and in your workspace. The checks stay indicative."}}, {"@type": "Question", "name": "Which formats can I export?", "acceptedAnswer": {"@type": "Answer", "text": "PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items."}}, {"@type": "Question", "name": "Does the customer have to sign up to see the project?", "acceptedAnswer": {"@type": "Answer", "text": "No. You send a read-only link: they see and print the project with no account, and do not see your text."}}, {"@type": "Question", "name": "Where is my data?", "acceptedAnswer": {"@type": "Answer", "text": "On servers in Italy. The texts of the projects stay yours: you export and delete them when you want. The site and the app use no tracking cookies or statistics."}}]}]}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('tad.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="../assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="TAD">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M8 24V8h16v16h-6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M8 24h4a6 6 0 0 0 6-6" fill="none" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        TAD
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#offer" data-offer hidden>Offer</a>
+        <a href="#outputs">What you get</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="lang"><a href="../" hreflang="it" lang="it">IT</a><strong>EN</strong></p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="Switch to dark theme" data-to-light="Switch to light theme">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>Open the editor</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">sofa 220x95 on west</p>
+        <h1 id="claim" data-claims="[&quot;Write the home. &lt;em&gt;The plan draws itself.&lt;/em&gt;&quot;, &quot;Interiors, &lt;em&gt;one line at a time.&lt;/em&gt;&quot;, &quot;From text &lt;em&gt;to a plan to scale.&lt;/em&gt;&quot;, &quot;Less mouse, &lt;em&gt;more projects.&lt;/em&gt;&quot;]">Write the home. <em>The plan draws itself.</em></h1>
+        <p class="lead">TAD is the text-driven CAD for interiors and furnishing. Write one line per room, door or item: the plan to scale, the areas, the list of items and the PDF with your title block come from the text, always in step.</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>Open the editor</a>
+          <a class="button ghost" href="#contact">Write to me</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>flat.txt</span></p>
+            <pre class="code"><span class="c"># One-bedroom flat: sizes in centimetres, north at the top</span>
+<span class="k">room</span> living <span class="s">&quot;Living room&quot;</span> <span class="n">520x400</span>
+  <span class="k">door</span> <span class="t">south</span> <span class="n">90</span> <span class="t">at</span> <span class="n">380</span>
+  <span class="k">window</span> <span class="t">north</span> <span class="n">160</span> <span class="t">at</span> <span class="n">300</span>
+  <span class="k">sofa</span> <span class="n">220x95</span> <span class="t">on</span> <span class="t">west</span>
+  <span class="k">rug</span> <span class="n">200x140</span> <span class="t">@</span> <span class="n">150</span> <span class="n">130</span>
+  <span class="k">table</span> <span class="n">140x80</span> <span class="t">on</span> <span class="t">east</span> <span class="s">&quot;Dining&quot;</span>
+  <span class="k">tv</span> <span class="t">on</span> <span class="t">north</span> <span class="t">at</span> <span class="n">60</span>
+
+<span class="k">room</span> bedroom <span class="s">&quot;Bedroom&quot;</span> <span class="n">380x400</span> <span class="t">east</span> <span class="t">of</span> living
+  <span class="k">door</span> <span class="t">west</span> <span class="n">80</span> <span class="t">at</span> <span class="n">30</span>
+  <span class="k">window</span> <span class="t">east</span> <span class="n">140</span>
+  <span class="k">bed</span> <span class="t">on</span> <span class="t">north</span>
+  <span class="k">nightstand</span> <span class="t">on</span> <span class="t">west</span> <span class="t">at</span> <span class="n">60</span>
+  <span class="k">wardrobe</span> <span class="n">200x60</span> <span class="t">on</span> <span class="t">west</span> <span class="t">at</span> <span class="n">-20</span>
+</pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>plan</span></p>
+            <div class="sheet">
+              <img src="../assets/plan-en.svg" width="1046" height="536" alt="Plan to scale of a living room and a bedroom with their furniture, generated from the text beside it">
+            </div>
+            <p class="notice"><code>line 14</code>It is where the door on line 11 swings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
+    <section id="offer" data-offer hidden>
+      <div class="wrap">
+        <h2>Launch offer</h2>
+        <p class="sub">For who comes now, while TAD grows.</p>
+        <div class="offer">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
+            <p class="offer-tag">Founders</p>
+            <h3 data-offer-text="{freeMonths} months free, then {discountPercent}% off for good"></h3>
+            <p data-offer-text="For the first {seats} who confirm their account: every feature."></p>
+            <p data-offer-text="Up to {maxProjects} projects and {maxSeats} people in the workspace." data-offer-if="maxProjects" hidden></p>
+            <p data-offer-text="At the first renewal after the {freeMonths} free months, a t-shirt as a gift." data-offer-if="tshirt" hidden></p>
+            <div class="seats">
+              <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
+              <p data-offer-text="{left} of {seats} seats left"></p>
+            </div>
+            <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Take your seat</a></p>
+          </article>
+          <article class="offer-card" data-offer-part="referral" hidden>
+            <p class="offer-tag">Bring a colleague</p>
+            <h3 data-offer-text="{months} months free each"></h3>
+            <p data-offer-text="When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months."></p>
+          </article>
+        </div>
+        <!-- About the months earned by inviting: said only once invitations have started. -->
+        <p class="caution" data-offer-if="active" hidden>The free months count from when the service becomes a paid one.</p>
+      </div>
+    </section>
+
+    <section id="outputs">
+      <div class="wrap">
+        <h2>One text, every document of the project</h2>
+        <p class="sub">You write them once. Change a line and they all follow.</p>
+        <div class="outputs">
+          <ul class="output-list">
+          <li><button type="button" data-output="0" aria-pressed="true"><h3>Plan to scale</h3><p>Walls with their thickness, doors with their swing, windows and furniture: one plan per floor. Redrawn at every keystroke.</p></button></li>
+          <li><button type="button" data-output="1" aria-pressed="false"><h3>Rooms and openings</h3><p>For each room its size, area and perimeter; doors and windows with wall, width and sill.</p></button></li>
+          <li><button type="button" data-output="2" aria-pressed="false"><h3>List of items</h3><p>Equal items grouped, with sizes, quantity and the rooms they are in. Exported as CSV.</p></button></li>
+          <li><button type="button" data-output="3" aria-pressed="false"><h3>PDF with title block</h3><p>Your firm's logo and data, customer, place, date and revision on every sheet.</p></button></li>
+          </ul>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>Plan to scale</span></p>
+            <div class="sheet">
+              <img data-output-image="0" src="../assets/plan-en.svg" width="1046" height="536" alt="Plan to scale" loading="lazy">
+              <img data-output-image="1" src="../assets/shot-rooms-en.png" width="1619" height="485" alt="Rooms and openings" loading="lazy" hidden>
+              <img data-output-image="2" src="../assets/shot-items-en.png" width="1619" height="392" alt="List of items" loading="lazy" hidden>
+              <img data-output-image="3" src="../assets/shot-pdf-en.png" width="1571" height="1077" alt="PDF with title block" loading="lazy" hidden>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>From text to plan in three moves</h2>
+        <p class="sub">No walls to drag, no furniture to line up with the mouse.</p>
+        <ol class="steps">
+          <li><b>1</b><h3>Write</h3><p>Room, size, position: "room kitchen 300x400 east of living". In Italian or English, even mixed. Indentation says what is in which room.</p></li>
+          <li><b>2</b><h3>Check</h3><p>Notices follow you as you write: items that overlap or stick out of the room, doors that cannot open, covered windows.</p></li>
+          <li><b>3</b><h3>Deliver</h3><p>PDF with your title block, a read-only link for the customer, lists as CSV.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>Made for who furnishes interiors</h2>
+        <p class="sub">Flats, homes on several floors, offices, shops: rooms side by side, doors and windows on the walls, furniture where you want it.</p>
+        <ul class="groups">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Write</h3><ul><li>Everyday words: room, door, window, bed, sofa, table. The Italian ones work the same.</li><li>Sizes in centimetres, or in metres and millimetres: 520x400, 5.2x4m.</li><li>Inline help, suggestions and a command menu always at the keyboard.</li><li>Blocks of lines to reuse and templates to start from: you write the usual kitchen once.</li><li>Your AI assistant writes with you: you connect it over MCP, it reads the guide, checks the project and saves it among yours.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Draw</h3><ul><li>The plan is born from the text and is to scale: it cannot fall behind.</li><li>Rooms go beside each other: "east of living". Walls come by themselves.</li><li>Items on a wall, in the middle or at coordinates; they turn by quarter turns.</li><li>Click a room or an item and you are back on its line.</li><li>Drag an item, a door or a window on the plan: its line rewrites itself. Double click and the item turns.</li><li>Homes on several floors: one line opens the floor, each floor has its own plan.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Count</h3><ul><li>Area and perimeter of each room, and the total.</li><li>Doors and windows with wall, width, height and sill.</li><li>Equal items grouped: how many and in which rooms.</li><li>Lists exported as CSV for the quote.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Check</h3><ul><li>Notices as you write: items that overlap or stick out of the room.</li><li>An item where a door swings or in front of an opening.</li><li>A tall cabinet in front of a window, a door that does not fit its wall.</li><li>The summary of the checks goes into the document.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4"/></svg><h3>Deliver</h3><ul><li>PDF on A4 sheets with title block: you set your firm once, it ends up on every document.</li><li>Read-only link: the customer sees and prints the project with no account, and does not see your text.</li><li>The plan as SVG for print and for other programs.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organise</h3><ul><li>Projects saved in folders: customer, property, room.</li><li>A state for each project: draft, in review, in production, archived.</li><li>Search in names, customers, notes and texts.</li><li>Twenty versions per project, to compare and take back. A thirty-day bin.</li><li>As a team: owner, editor, reviewer. History and comments on every project.</li></ul></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sign">
+      <div class="wrap">
+        <h2>The checks help. The design is yours.</h2>
+        <p class="caution">TAD's checks are indicative: they help not to forget anything while writing, they work on the sizes you enter and replace neither a survey, nor a designer, nor the verifications required by building, safety and accessibility rules.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details><summary>What is TAD?</summary><p>TAD (Text-Aided Design) is a text-driven CAD, deliberately simple, for interiors and furnishing. You describe the rooms one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items and the PDF with your title block.</p></details>
+          <details><summary>Who is it for?</summary><p>For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians.</p></details>
+          <details><summary>Does TAD verify that the design complies with the rules?</summary><p>No. TAD&#x27;s checks are indicative: they flag slips such as overlapping items or doors that cannot open, and replace neither a survey, nor a designer, nor the verifications required by the rules.</p></details>
+          <details><summary>Do I have to install anything?</summary><p>No. TAD is used from the browser, on computers and tablets, with your own account. Who wants can install it as an app from the browser.</p></details>
+          <details><summary>Do I have to write everything by hand?</summary><p>No. Items, doors and windows can also be moved with the mouse, by dragging them on the plan: TAD rewrites the line for you and the text stays the only source of the project. Rooms and sizes are written.</p></details>
+          <details><summary>Can I design a home on several floors?</summary><p>Yes. One line opens each floor and the rooms that follow belong to it: each floor has its own plan and its own sheet in the PDF, and the lists say which floor each room is on.</p></details>
+          <details><summary>Can my AI assistant help me?</summary><p>Yes. TAD has an MCP server: you connect your assistant (Claude and the other MCP clients) with a personal token you make and withdraw from the profile. The assistant reads the guide to the language, writes and checks the project with you, draws the plan and saves it among your projects, with your role and in your workspace. The checks stay indicative.</p></details>
+          <details><summary>Which formats can I export?</summary><p>PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items.</p></details>
+          <details><summary>Does the customer have to sign up to see the project?</summary><p>No. You send a read-only link: they see and print the project with no account, and do not see your text.</p></details>
+          <details><summary>Where is my data?</summary><p>On servers in Italy. The texts of the projects stay yours: you export and delete them when you want. The site and the app use no tracking cookies or statistics.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Want to use it on your next project?</h2>
+        <p class="sub">Tell me what work you do and what you would need: I answer in person.</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="en"
+          data-label-name="Your name"
+          data-label-email="Your email"
+          data-label-message="What you want to tell me"
+          data-label-button="Send"
+        ></div>
+        <noscript><p>The contact form needs JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="app-soon" aria-labelledby="app-soon-title">
+    <h2 id="app-soon-title">Coming soon</h2>
+    <p>The editor will be available soon.</p>
+    <form method="dialog"><button class="button small">Close</button></form>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <p>TAD is a MindContact project by Luttino Roberto · VAT IT10699860010</p>
+      <p>No cookies, no tracking. Fonts and images served from here.</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

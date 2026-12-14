@@ -1,0 +1,66 @@
+# Publishes site/ (generated and committed) to GitHub Pages at every push to
+# main that touches the pages or their sources.
+#
+# In the repository: Pages with source "GitHub Actions" and the custom domain
+# (Settings → Pages). The repository variable APP_URL holds the address of the
+# app, which the "open the editor" buttons point to; while it is not set they
+# open a "coming soon" notice. The variable API_URL holds the address of the
+# app's API (https://<app>/api): the launch offer is read from there and is
+# not shown while it is not set. No secret.
+name: pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'page.html', 'texts.json', 'build.py', 'scripts/test.sh', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pages are up to date with their sources, no email address in them
+        run: scripts/test.sh
+      - name: Address of the app
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+        run: |
+          grep -q "^const APP_URL = '';$" site/assets/site.js
+          case "$APP_URL" in
+            "") echo "APP_URL not set: the buttons say the editor is coming soon" ;;
+            https://*) sed -i "s|^const APP_URL = '';$|const APP_URL = '${APP_URL}';|" site/assets/site.js ;;
+            *) echo "::error::repository variable APP_URL is not an https address"; exit 1 ;;
+          esac
+      - name: Address of the API
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: |
+          grep -q "^const API_URL = '';$" site/assets/site.js
+          case "$API_URL" in
+            "") echo "API_URL not set: the launch offer is not shown" ;;
+            https://*) sed -i "s|^const API_URL = '';$|const API_URL = '${API_URL}';|" site/assets/site.js ;;
+            *) echo "::error::repository variable API_URL is not an https address"; exit 1 ;;
+          esac
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,217 @@
+# TAD
+
+> TAD (Text-Aided Design) è un CAD a testo per interni e arredamento: si descrivono gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi, il PDF con cartiglio e una serie di avvisi indicativi.
+
+Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.
+
+## Un testo, tutti i documenti del progetto
+
+- Pianta in scala: Muri con il loro spessore, porte con il verso di apertura, finestre e arredi: una pianta per piano. Si ridisegna a ogni tasto.
+- Stanze e aperture: Per ogni stanza misure, superficie e perimetro; porte e finestre con parete, larghezza e davanzale.
+- Elenco degli arredi: Arredi uguali raggruppati, con misure, quantità e stanze in cui stanno. Esportabile in CSV.
+- PDF con cartiglio: Logo e dati della tua impresa, committente, luogo, data e revisione su ogni foglio.
+
+## Dal testo alla pianta in tre mosse
+
+1. Scrivi: Stanza, misure, posizione: «stanza cucina 300x400 a est di soggiorno». In italiano o in inglese, anche mescolati. Il rientro dice cosa sta in quale stanza.
+2. Controlla: Gli avvisi ti seguono mentre scrivi: arredi che si sovrappongono o escono dalla stanza, porte che non si aprono, finestre coperte.
+3. Consegna: PDF con il tuo cartiglio, collegamento in sola lettura per il cliente, elenchi in CSV.
+
+## Fatto per chi gli interni li arreda
+
+### Scrivi
+
+- Parole di tutti i giorni: stanza, porta, finestra, letto, divano, tavolo. Quelle inglesi valgono uguale.
+- Misure in centimetri, oppure in metri e millimetri: 520x400, 5.2x4m.
+- Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.
+- Blocchi di righe da riusare e modelli da cui partire: la cucina tipo la scrivi una volta.
+- Il tuo assistente AI scrive con te: lo colleghi via MCP, legge la guida, controlla il progetto e lo salva fra i tuoi.
+
+### Disegna
+
+- La pianta nasce dal testo ed è in scala: non può restare indietro.
+- Le stanze si mettono una accanto all’altra: «a est di soggiorno». I muri vengono da soli.
+- Arredi su una parete, al centro o a coordinate; ruotano a quarti di giro.
+- Clicchi una stanza o un arredo e torni alla sua riga.
+- Trascini un arredo, una porta o una finestra sulla pianta: la sua riga si riscrive da sola. Doppio clic e l’arredo ruota.
+- Case su più piani: una riga apre il piano, ogni piano ha la sua pianta.
+
+### Conta
+
+- Superficie e perimetro di ogni stanza, e il totale.
+- Porte e finestre con parete, larghezza, altezza e davanzale.
+- Arredi uguali raggruppati: quanti sono e in quali stanze.
+- Liste esportabili in CSV per il preventivo.
+
+### Verifica
+
+- Avvisi mentre scrivi: arredi sovrapposti o che escono dalla stanza.
+- Un arredo dove si apre una porta o davanti a un varco.
+- Un mobile alto davanti a una finestra, una porta che non sta nella sua parete.
+- Il riepilogo delle verifiche entra nel documento.
+
+### Consegna
+
+- PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.
+- Collegamento in sola lettura: il cliente vede e stampa il progetto senza account, e non vede il tuo testo.
+- Pianta in SVG per la stampa e per altri programmi.
+
+### Organizza
+
+- Progetti salvati in cartelle: cliente, immobile, stanza.
+- Uno stato per ogni progetto: bozza, da revisionare, in produzione, archiviato.
+- Ricerca in nomi, committenti, note e testi.
+- Venti versioni per progetto, da confrontare e riprendere. Cestino di trenta giorni.
+- In squadra: titolare, redattore, revisore. Storia e commenti su ogni progetto.
+
+## Le verifiche aiutano. Il progetto è tuo.
+
+Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.
+
+## Domande frequenti
+
+### Che cos’è TAD?
+
+TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e arredamento. Descrivi gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi e il PDF con il tuo cartiglio.
+
+### Per chi è pensato?
+
+Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.
+
+### TAD verifica che il progetto rispetti le norme?
+
+No. Le verifiche di TAD sono indicative: segnalano sviste come arredi sovrapposti o porte che non si aprono, e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme.
+
+### Devo installare qualcosa?
+
+No. TAD si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser.
+
+### Devo scrivere tutto a mano?
+
+No. Arredi, porte e finestre si spostano anche con il mouse, trascinandoli sulla pianta: TAD riscrive la riga per te e il testo resta l’unica fonte del progetto. Stanze e misure si scrivono.
+
+### Posso progettare una casa su più piani?
+
+Sì. Una riga apre ogni piano e le stanze che seguono gli appartengono: ogni piano ha la sua pianta e il suo foglio nel PDF, e gli elenchi dicono a che piano sta ogni stanza.
+
+### Posso farmi aiutare dal mio assistente AI?
+
+Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale che crei e ritiri dal profilo. L’assistente legge la guida al linguaggio, scrive e controlla il progetto con te, disegna la pianta e lo salva fra i tuoi progetti, con il tuo ruolo e nel tuo spazio di lavoro. Le verifiche restano indicative.
+
+### In quali formati posso esportare?
+
+PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi.
+
+### Il cliente deve registrarsi per vedere il progetto?
+
+No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo.
+
+### Dove stanno i miei dati?
+
+Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche.
+
+## One text, every document of the project
+
+- Plan to scale: Walls with their thickness, doors with their swing, windows and furniture: one plan per floor. Redrawn at every keystroke.
+- Rooms and openings: For each room its size, area and perimeter; doors and windows with wall, width and sill.
+- List of items: Equal items grouped, with sizes, quantity and the rooms they are in. Exported as CSV.
+- PDF with title block: Your firm's logo and data, customer, place, date and revision on every sheet.
+
+## From text to plan in three moves
+
+1. Write: Room, size, position: "room kitchen 300x400 east of living". In Italian or English, even mixed. Indentation says what is in which room.
+2. Check: Notices follow you as you write: items that overlap or stick out of the room, doors that cannot open, covered windows.
+3. Deliver: PDF with your title block, a read-only link for the customer, lists as CSV.
+
+## Made for who furnishes interiors
+
+### Write
+
+- Everyday words: room, door, window, bed, sofa, table. The Italian ones work the same.
+- Sizes in centimetres, or in metres and millimetres: 520x400, 5.2x4m.
+- Inline help, suggestions and a command menu always at the keyboard.
+- Blocks of lines to reuse and templates to start from: you write the usual kitchen once.
+- Your AI assistant writes with you: you connect it over MCP, it reads the guide, checks the project and saves it among yours.
+
+### Draw
+
+- The plan is born from the text and is to scale: it cannot fall behind.
+- Rooms go beside each other: "east of living". Walls come by themselves.
+- Items on a wall, in the middle or at coordinates; they turn by quarter turns.
+- Click a room or an item and you are back on its line.
+- Drag an item, a door or a window on the plan: its line rewrites itself. Double click and the item turns.
+- Homes on several floors: one line opens the floor, each floor has its own plan.
+
+### Count
+
+- Area and perimeter of each room, and the total.
+- Doors and windows with wall, width, height and sill.
+- Equal items grouped: how many and in which rooms.
+- Lists exported as CSV for the quote.
+
+### Check
+
+- Notices as you write: items that overlap or stick out of the room.
+- An item where a door swings or in front of an opening.
+- A tall cabinet in front of a window, a door that does not fit its wall.
+- The summary of the checks goes into the document.
+
+### Deliver
+
+- PDF on A4 sheets with title block: you set your firm once, it ends up on every document.
+- Read-only link: the customer sees and prints the project with no account, and does not see your text.
+- The plan as SVG for print and for other programs.
+
+### Organise
+
+- Projects saved in folders: customer, property, room.
+- A state for each project: draft, in review, in production, archived.
+- Search in names, customers, notes and texts.
+- Twenty versions per project, to compare and take back. A thirty-day bin.
+- As a team: owner, editor, reviewer. History and comments on every project.
+
+## The checks help. The design is yours.
+
+TAD's checks are indicative: they help not to forget anything while writing, they work on the sizes you enter and replace neither a survey, nor a designer, nor the verifications required by building, safety and accessibility rules.
+
+## Frequently asked questions
+
+### What is TAD?
+
+TAD (Text-Aided Design) is a text-driven CAD, deliberately simple, for interiors and furnishing. You describe the rooms one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items and the PDF with your title block.
+
+### Who is it for?
+
+For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians.
+
+### Does TAD verify that the design complies with the rules?
+
+No. TAD's checks are indicative: they flag slips such as overlapping items or doors that cannot open, and replace neither a survey, nor a designer, nor the verifications required by the rules.
+
+### Do I have to install anything?
+
+No. TAD is used from the browser, on computers and tablets, with your own account. Who wants can install it as an app from the browser.
+
+### Do I have to write everything by hand?
+
+No. Items, doors and windows can also be moved with the mouse, by dragging them on the plan: TAD rewrites the line for you and the text stays the only source of the project. Rooms and sizes are written.
+
+### Can I design a home on several floors?
+
+Yes. One line opens each floor and the rooms that follow belong to it: each floor has its own plan and its own sheet in the PDF, and the lists say which floor each room is on.
+
+### Can my AI assistant help me?
+
+Yes. TAD has an MCP server: you connect your assistant (Claude and the other MCP clients) with a personal token you make and withdraw from the profile. The assistant reads the guide to the language, writes and checks the project with you, draws the plan and saves it among your projects, with your role and in your workspace. The checks stay indicative.
+
+### Which formats can I export?
+
+PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items.
+
+### Does the customer have to sign up to see the project?
+
+No. You send a read-only link: they see and print the project with no account, and do not see your text.
+
+### Where is my data?
+
+On servers in Italy. The texts of the projects stay yours: you export and delete them when you want. The site and the app use no tracking cookies or statistics.

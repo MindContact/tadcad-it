@@ -1,0 +1,6 @@
+# Every page of this site is public and may be crawled, by search engines and
+# AI assistants alike. Index for assistants: https://tadcad.it/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://tadcad.it/sitemap.xml

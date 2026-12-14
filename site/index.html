@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>TAD — Scrivi la casa: pianta, elenchi e PDF escono dal testo</title>
+  <meta name="description" content="CAD a testo per interni e arredamento: una riga per stanza, porta o arredo e hai la pianta in scala, le superfici, l’elenco degli arredi e il PDF con il tuo cartiglio.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://tadcad.it/">
+  <link rel="alternate" hreflang="it" href="https://tadcad.it/">
+  <link rel="alternate" hreflang="en" href="https://tadcad.it/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tadcad.it/">
+  <meta property="og:site_name" content="TAD">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scrivi la casa. La pianta si disegna da sola.">
+  <meta property="og:description" content="CAD a testo per interni e arredamento: una riga per stanza, porta o arredo e hai la pianta in scala, le superfici, l’elenco degli arredi e il PDF con il tuo cartiglio.">
+  <meta property="og:url" content="https://tadcad.it/">
+  <meta property="og:image" content="https://tadcad.it/assets/og-it.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TAD: il testo di un bilocale e la pianta in scala che ne esce">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mindcontact.net/#organization", "name": "MindContact", "url": "https://mindcontact.net/"}, {"@type": "WebSite", "@id": "https://tadcad.it/#website", "url": "https://tadcad.it/", "name": "TAD", "inLanguage": ["it", "en"], "publisher": {"@id": "https://mindcontact.net/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://tadcad.it/#software", "name": "TAD", "url": "https://tadcad.it/", "description": "TAD (Text-Aided Design) è un CAD a testo per interni e arredamento: si descrivono gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi, il PDF con cartiglio e una serie di avvisi indicativi.", "applicationCategory": "DesignApplication", "applicationSubCategory": "Interior design CAD", "operatingSystem": "Web", "inLanguage": ["it", "en"], "image": "https://tadcad.it/assets/og-it.png", "featureList": ["Pianta in scala", "Stanze e aperture", "Elenco degli arredi", "PDF con cartiglio"], "publisher": {"@id": "https://mindcontact.net/#organization"}}, {"@type": "FAQPage", "@id": "https://tadcad.it/#faq", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "Che cos’è TAD?", "acceptedAnswer": {"@type": "Answer", "text": "TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e arredamento. Descrivi gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi e il PDF con il tuo cartiglio."}}, {"@type": "Question", "name": "Per chi è pensato?", "acceptedAnswer": {"@type": "Answer", "text": "Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici."}}, {"@type": "Question", "name": "TAD verifica che il progetto rispetti le norme?", "acceptedAnswer": {"@type": "Answer", "text": "No. Le verifiche di TAD sono indicative: segnalano sviste come arredi sovrapposti o porte che non si aprono, e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme."}}, {"@type": "Question", "name": "Devo installare qualcosa?", "acceptedAnswer": {"@type": "Answer", "text": "No. TAD si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser."}}, {"@type": "Question", "name": "Devo scrivere tutto a mano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Arredi, porte e finestre si spostano anche con il mouse, trascinandoli sulla pianta: TAD riscrive la riga per te e il testo resta l’unica fonte del progetto. Stanze e misure si scrivono."}}, {"@type": "Question", "name": "Posso progettare una casa su più piani?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Una riga apre ogni piano e le stanze che seguono gli appartengono: ogni piano ha la sua pianta e il suo foglio nel PDF, e gli elenchi dicono a che piano sta ogni stanza."}}, {"@type": "Question", "name": "Posso farmi aiutare dal mio assistente AI?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale che crei e ritiri dal profilo. L’assistente legge la guida al linguaggio, scrive e controlla il progetto con te, disegna la pianta e lo salva fra i tuoi progetti, con il tuo ruolo e nel tuo spazio di lavoro. Le verifiche restano indicative."}}, {"@type": "Question", "name": "In quali formati posso esportare?", "acceptedAnswer": {"@type": "Answer", "text": "PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi."}}, {"@type": "Question", "name": "Il cliente deve registrarsi per vedere il progetto?", "acceptedAnswer": {"@type": "Answer", "text": "No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo."}}, {"@type": "Question", "name": "Dove stanno i miei dati?", "acceptedAnswer": {"@type": "Answer", "text": "Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche."}}]}]}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('tad.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="TAD">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M8 24V8h16v16h-6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M8 24h4a6 6 0 0 0 6-6" fill="none" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        TAD
+      </a>
+      <nav class="nav" aria-label="Sezioni">
+        <a href="#offer" data-offer hidden>Offerta</a>
+        <a href="#outputs">Cosa ottieni</a>
+        <a href="#how">Come funziona</a>
+        <a href="#features">Funzioni</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+      <p class="lang"><strong>IT</strong><a href="en/" hreflang="en" lang="en">EN</a></p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="Passa al tema scuro" data-to-light="Passa al tema chiaro">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>Apri l’editor</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">divano 220x95 su ovest</p>
+        <h1 id="claim" data-claims="[&quot;Scrivi la casa. &lt;em&gt;La pianta si disegna da sola.&lt;/em&gt;&quot;, &quot;Gli interni, &lt;em&gt;una riga alla volta.&lt;/em&gt;&quot;, &quot;Dal testo &lt;em&gt;alla pianta in scala.&lt;/em&gt;&quot;, &quot;Meno mouse, &lt;em&gt;più progetti.&lt;/em&gt;&quot;]">Scrivi la casa. <em>La pianta si disegna da sola.</em></h1>
+        <p class="lead">TAD è il CAD a testo per interni e arredamento. Scrivi una riga per stanza, porta o arredo: pianta in scala, superfici, elenco degli arredi e PDF con il tuo cartiglio escono dal testo, sempre allineati.</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>Apri l’editor</a>
+          <a class="button ghost" href="#contact">Scrivimi</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>bilocale.txt</span></p>
+            <pre class="code"><span class="c"># Bilocale: misure in centimetri, nord in alto</span>
+<span class="k">stanza</span> soggiorno <span class="s">&quot;Soggiorno&quot;</span> <span class="n">520x400</span>
+  <span class="k">porta</span> <span class="t">sud</span> <span class="n">90</span> <span class="t">a</span> <span class="n">380</span>
+  <span class="k">finestra</span> <span class="t">nord</span> <span class="n">160</span> <span class="t">a</span> <span class="n">300</span>
+  <span class="k">divano</span> <span class="n">220x95</span> <span class="t">su</span> <span class="t">ovest</span>
+  <span class="k">tappeto</span> <span class="n">200x140</span> <span class="t">@</span> <span class="n">150</span> <span class="n">130</span>
+  <span class="k">tavolo</span> <span class="n">140x80</span> <span class="t">su</span> <span class="t">est</span> <span class="s">&quot;Pranzo&quot;</span>
+  <span class="k">tv</span> <span class="t">su</span> <span class="t">nord</span> <span class="t">a</span> <span class="n">60</span>
+
+<span class="k">stanza</span> camera <span class="s">&quot;Camera&quot;</span> <span class="n">380x400</span> <span class="t">a</span> <span class="t">est</span> <span class="t">di</span> soggiorno
+  <span class="k">porta</span> <span class="t">ovest</span> <span class="n">80</span> <span class="t">a</span> <span class="n">30</span>
+  <span class="k">finestra</span> <span class="t">est</span> <span class="n">140</span>
+  <span class="k">letto</span> <span class="t">su</span> <span class="t">nord</span>
+  <span class="k">comodino</span> <span class="t">su</span> <span class="t">ovest</span> <span class="t">a</span> <span class="n">60</span>
+  <span class="k">armadio</span> <span class="n">200x60</span> <span class="t">su</span> <span class="t">ovest</span> <span class="t">a</span> <span class="n">-20</span>
+</pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>pianta</span></p>
+            <div class="sheet">
+              <img src="assets/plan-it.svg" width="1046" height="536" alt="Pianta in scala di un soggiorno e di una camera con i loro arredi, generata dal testo a fianco">
+            </div>
+            <p class="notice"><code>riga 14</code>È nello spazio in cui si apre la porta di riga 11.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
+    <section id="offer" data-offer hidden>
+      <div class="wrap">
+        <h2>Offerta di lancio</h2>
+        <p class="sub">Per chi arriva adesso, mentre TAD cresce.</p>
+        <div class="offer">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
+            <p class="offer-tag">Fondatori</p>
+            <h3 data-offer-text="{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre"></h3>
+            <p data-offer-text="Per i primi {seats} che confermano l’account: tutte le funzionalità."></p>
+            <p data-offer-text="Fino a {maxProjects} progetti e {maxSeats} persone nello spazio di lavoro." data-offer-if="maxProjects" hidden></p>
+            <p data-offer-text="Al primo rinnovo dopo i {freeMonths} mesi gratis, una maglietta in omaggio." data-offer-if="tshirt" hidden></p>
+            <div class="seats">
+              <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
+              <p data-offer-text="Restano {left} posti su {seats}"></p>
+            </div>
+            <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Prendi il tuo posto</a></p>
+          </article>
+          <article class="offer-card" data-offer-part="referral" hidden>
+            <p class="offer-tag">Porta un collega</p>
+            <h3 data-offer-text="{months} mesi gratis a testa"></h3>
+            <p data-offer-text="Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi."></p>
+          </article>
+        </div>
+        <!-- About the months earned by inviting: said only once invitations have started. -->
+        <p class="caution" data-offer-if="active" hidden>I mesi gratis si contano da quando il servizio diventa a pagamento.</p>
+      </div>
+    </section>
+
+    <section id="outputs">
+      <div class="wrap">
+        <h2>Un testo, tutti i documenti del progetto</h2>
+        <p class="sub">Li scrivi una volta sola. Cambi una riga e si aggiornano tutti.</p>
+        <div class="outputs">
+          <ul class="output-list">
+          <li><button type="button" data-output="0" aria-pressed="true"><h3>Pianta in scala</h3><p>Muri con il loro spessore, porte con il verso di apertura, finestre e arredi: una pianta per piano. Si ridisegna a ogni tasto.</p></button></li>
+          <li><button type="button" data-output="1" aria-pressed="false"><h3>Stanze e aperture</h3><p>Per ogni stanza misure, superficie e perimetro; porte e finestre con parete, larghezza e davanzale.</p></button></li>
+          <li><button type="button" data-output="2" aria-pressed="false"><h3>Elenco degli arredi</h3><p>Arredi uguali raggruppati, con misure, quantità e stanze in cui stanno. Esportabile in CSV.</p></button></li>
+          <li><button type="button" data-output="3" aria-pressed="false"><h3>PDF con cartiglio</h3><p>Logo e dati della tua impresa, committente, luogo, data e revisione su ogni foglio.</p></button></li>
+          </ul>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>Pianta in scala</span></p>
+            <div class="sheet">
+              <img data-output-image="0" src="assets/plan-it.svg" width="1046" height="536" alt="Pianta in scala" loading="lazy">
+              <img data-output-image="1" src="assets/shot-rooms-it.png" width="1619" height="485" alt="Stanze e aperture" loading="lazy" hidden>
+              <img data-output-image="2" src="assets/shot-items-it.png" width="1619" height="392" alt="Elenco degli arredi" loading="lazy" hidden>
+              <img data-output-image="3" src="assets/shot-pdf-it.png" width="1571" height="1077" alt="PDF con cartiglio" loading="lazy" hidden>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>Dal testo alla pianta in tre mosse</h2>
+        <p class="sub">Niente muri da trascinare, niente arredi da allineare con il mouse.</p>
+        <ol class="steps">
+          <li><b>1</b><h3>Scrivi</h3><p>Stanza, misure, posizione: «stanza cucina 300x400 a est di soggiorno». In italiano o in inglese, anche mescolati. Il rientro dice cosa sta in quale stanza.</p></li>
+          <li><b>2</b><h3>Controlla</h3><p>Gli avvisi ti seguono mentre scrivi: arredi che si sovrappongono o escono dalla stanza, porte che non si aprono, finestre coperte.</p></li>
+          <li><b>3</b><h3>Consegna</h3><p>PDF con il tuo cartiglio, collegamento in sola lettura per il cliente, elenchi in CSV.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>Fatto per chi gli interni li arreda</h2>
+        <p class="sub">Appartamenti, case su più piani, uffici, negozi: stanze affiancate, porte e finestre sulle pareti, arredi dove li vuoi.</p>
+        <ul class="groups">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Scrivi</h3><ul><li>Parole di tutti i giorni: stanza, porta, finestra, letto, divano, tavolo. Quelle inglesi valgono uguale.</li><li>Misure in centimetri, oppure in metri e millimetri: 520x400, 5.2x4m.</li><li>Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.</li><li>Blocchi di righe da riusare e modelli da cui partire: la cucina tipo la scrivi una volta.</li><li>Il tuo assistente AI scrive con te: lo colleghi via MCP, legge la guida, controlla il progetto e lo salva fra i tuoi.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Disegna</h3><ul><li>La pianta nasce dal testo ed è in scala: non può restare indietro.</li><li>Le stanze si mettono una accanto all’altra: «a est di soggiorno». I muri vengono da soli.</li><li>Arredi su una parete, al centro o a coordinate; ruotano a quarti di giro.</li><li>Clicchi una stanza o un arredo e torni alla sua riga.</li><li>Trascini un arredo, una porta o una finestra sulla pianta: la sua riga si riscrive da sola. Doppio clic e l’arredo ruota.</li><li>Case su più piani: una riga apre il piano, ogni piano ha la sua pianta.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Conta</h3><ul><li>Superficie e perimetro di ogni stanza, e il totale.</li><li>Porte e finestre con parete, larghezza, altezza e davanzale.</li><li>Arredi uguali raggruppati: quanti sono e in quali stanze.</li><li>Liste esportabili in CSV per il preventivo.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Verifica</h3><ul><li>Avvisi mentre scrivi: arredi sovrapposti o che escono dalla stanza.</li><li>Un arredo dove si apre una porta o davanti a un varco.</li><li>Un mobile alto davanti a una finestra, una porta che non sta nella sua parete.</li><li>Il riepilogo delle verifiche entra nel documento.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4"/></svg><h3>Consegna</h3><ul><li>PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.</li><li>Collegamento in sola lettura: il cliente vede e stampa il progetto senza account, e non vede il tuo testo.</li><li>Pianta in SVG per la stampa e per altri programmi.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organizza</h3><ul><li>Progetti salvati in cartelle: cliente, immobile, stanza.</li><li>Uno stato per ogni progetto: bozza, da revisionare, in produzione, archiviato.</li><li>Ricerca in nomi, committenti, note e testi.</li><li>Venti versioni per progetto, da confrontare e riprendere. Cestino di trenta giorni.</li><li>In squadra: titolare, redattore, revisore. Storia e commenti su ogni progetto.</li></ul></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sign">
+      <div class="wrap">
+        <h2>Le verifiche aiutano. Il progetto è tuo.</h2>
+        <p class="caution">Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Domande frequenti</h2>
+        <div class="faq">
+          <details><summary>Che cos’è TAD?</summary><p>TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e arredamento. Descrivi gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi e il PDF con il tuo cartiglio.</p></details>
+          <details><summary>Per chi è pensato?</summary><p>Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.</p></details>
+          <details><summary>TAD verifica che il progetto rispetti le norme?</summary><p>No. Le verifiche di TAD sono indicative: segnalano sviste come arredi sovrapposti o porte che non si aprono, e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme.</p></details>
+          <details><summary>Devo installare qualcosa?</summary><p>No. TAD si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser.</p></details>
+          <details><summary>Devo scrivere tutto a mano?</summary><p>No. Arredi, porte e finestre si spostano anche con il mouse, trascinandoli sulla pianta: TAD riscrive la riga per te e il testo resta l’unica fonte del progetto. Stanze e misure si scrivono.</p></details>
+          <details><summary>Posso progettare una casa su più piani?</summary><p>Sì. Una riga apre ogni piano e le stanze che seguono gli appartengono: ogni piano ha la sua pianta e il suo foglio nel PDF, e gli elenchi dicono a che piano sta ogni stanza.</p></details>
+          <details><summary>Posso farmi aiutare dal mio assistente AI?</summary><p>Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale che crei e ritiri dal profilo. L’assistente legge la guida al linguaggio, scrive e controlla il progetto con te, disegna la pianta e lo salva fra i tuoi progetti, con il tuo ruolo e nel tuo spazio di lavoro. Le verifiche restano indicative.</p></details>
+          <details><summary>In quali formati posso esportare?</summary><p>PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi.</p></details>
+          <details><summary>Il cliente deve registrarsi per vedere il progetto?</summary><p>No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo.</p></details>
+          <details><summary>Dove stanno i miei dati?</summary><p>Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Vuoi usarlo sul tuo prossimo progetto?</h2>
+        <p class="sub">Scrivimi che lavori fai e cosa ti servirebbe: rispondo di persona.</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="it"
+          data-label-name="Come ti chiami"
+          data-label-email="La tua e-mail"
+          data-label-message="Cosa mi vuoi dire"
+          data-label-button="Manda"
+        ></div>
+        <noscript><p>Il modulo di contatto richiede JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="app-soon" aria-labelledby="app-soon-title">
+    <h2 id="app-soon-title">Presto disponibile</h2>
+    <p>L’editor sarà presto disponibile.</p>
+    <form method="dialog"><button class="button small">Chiudi</button></form>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <p>TAD è un progetto MindContact di Luttino Roberto · P.IVA 10699860010</p>
+      <p>Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,408 @@
+{
+  "it": {
+    "title": "TAD — Scrivi la casa: pianta, elenchi e PDF escono dal testo",
+    "description": "CAD a testo per interni e arredamento: una riga per stanza, porta o arredo e hai la pianta in scala, le superfici, l’elenco degli arredi e il PDF con il tuo cartiglio.",
+    "nav_label": "Sezioni",
+    "nav_outputs": "Cosa ottieni",
+    "nav_how": "Come funziona",
+    "nav_features": "Funzioni",
+    "nav_contact": "Contatti",
+    "theme_to_dark": "Passa al tema scuro",
+    "theme_to_light": "Passa al tema chiaro",
+    "cta_app": "Apri l’editor",
+    "cta_contact": "Scrivimi",
+    "app_soon_title": "Presto disponibile",
+    "app_soon_text": "L’editor sarà presto disponibile.",
+    "app_soon_close": "Chiudi",
+    "eyebrow": "divano 220x95 su ovest",
+    "claims": [
+      "Scrivi la casa. <em>La pianta si disegna da sola.</em>",
+      "Gli interni, <em>una riga alla volta.</em>",
+      "Dal testo <em>alla pianta in scala.</em>",
+      "Meno mouse, <em>più progetti.</em>"
+    ],
+    "lead": "TAD è il CAD a testo per interni e arredamento. Scrivi una riga per stanza, porta o arredo: pianta in scala, superfici, elenco degli arredi e PDF con il tuo cartiglio escono dal testo, sempre allineati.",
+    "demo_text_title": "bilocale.txt",
+    "demo_schema_title": "pianta",
+    "demo_alt": "Pianta in scala di un soggiorno e di una camera con i loro arredi, generata dal testo a fianco",
+    "notice_where": "riga 14",
+    "notice": "È nello spazio in cui si apre la porta di riga 11.",
+    "outputs_h2": "Un testo, tutti i documenti del progetto",
+    "outputs_sub": "Li scrivi una volta sola. Cambi una riga e si aggiornano tutti.",
+    "outputs": [
+      [
+        "Pianta in scala",
+        "Muri con il loro spessore, porte con il verso di apertura, finestre e arredi: una pianta per piano. Si ridisegna a ogni tasto."
+      ],
+      [
+        "Stanze e aperture",
+        "Per ogni stanza misure, superficie e perimetro; porte e finestre con parete, larghezza e davanzale."
+      ],
+      [
+        "Elenco degli arredi",
+        "Arredi uguali raggruppati, con misure, quantità e stanze in cui stanno. Esportabile in CSV."
+      ],
+      [
+        "PDF con cartiglio",
+        "Logo e dati della tua impresa, committente, luogo, data e revisione su ogni foglio."
+      ]
+    ],
+    "nav_offer": "Offerta",
+    "offer_h2": "Offerta di lancio",
+    "offer_sub": "Per chi arriva adesso, mentre TAD cresce.",
+    "offer_founders_tag": "Fondatori",
+    "offer_founders_title": "{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre",
+    "offer_founders_text": "Per i primi {seats} che confermano l’account: tutte le funzionalità.",
+    "offer_founders_limits": "Fino a {maxProjects} progetti e {maxSeats} persone nello spazio di lavoro.",
+    "offer_founders_tshirt": "Al primo rinnovo dopo i {freeMonths} mesi gratis, una maglietta in omaggio.",
+    "offer_seats": "Restano {left} posti su {seats}",
+    "offer_cta": "Prendi il tuo posto",
+    "offer_referral_tag": "Porta un collega",
+    "offer_referral_title": "{months} mesi gratis a testa",
+    "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
+    "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
+    "how_h2": "Dal testo alla pianta in tre mosse",
+    "how_sub": "Niente muri da trascinare, niente arredi da allineare con il mouse.",
+    "steps": [
+      [
+        "Scrivi",
+        "Stanza, misure, posizione: «stanza cucina 300x400 a est di soggiorno». In italiano o in inglese, anche mescolati. Il rientro dice cosa sta in quale stanza."
+      ],
+      [
+        "Controlla",
+        "Gli avvisi ti seguono mentre scrivi: arredi che si sovrappongono o escono dalla stanza, porte che non si aprono, finestre coperte."
+      ],
+      [
+        "Consegna",
+        "PDF con il tuo cartiglio, collegamento in sola lettura per il cliente, elenchi in CSV."
+      ]
+    ],
+    "features_h2": "Fatto per chi gli interni li arreda",
+    "features_sub": "Appartamenti, case su più piani, uffici, negozi: stanze affiancate, porte e finestre sulle pareti, arredi dove li vuoi.",
+    "groups": [
+      [
+        "text",
+        "Scrivi",
+        [
+          "Parole di tutti i giorni: stanza, porta, finestra, letto, divano, tavolo. Quelle inglesi valgono uguale.",
+          "Misure in centimetri, oppure in metri e millimetri: 520x400, 5.2x4m.",
+          "Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.",
+          "Blocchi di righe da riusare e modelli da cui partire: la cucina tipo la scrivi una volta.",
+          "Il tuo assistente AI scrive con te: lo colleghi via MCP, legge la guida, controlla il progetto e lo salva fra i tuoi."
+        ]
+      ],
+      [
+        "tree",
+        "Disegna",
+        [
+          "La pianta nasce dal testo ed è in scala: non può restare indietro.",
+          "Le stanze si mettono una accanto all’altra: «a est di soggiorno». I muri vengono da soli.",
+          "Arredi su una parete, al centro o a coordinate; ruotano a quarti di giro.",
+          "Clicchi una stanza o un arredo e torni alla sua riga.",
+          "Trascini un arredo, una porta o una finestra sulla pianta: la sua riga si riscrive da sola. Doppio clic e l’arredo ruota.",
+          "Case su più piani: una riga apre il piano, ogni piano ha la sua pianta."
+        ]
+      ],
+      [
+        "file",
+        "Conta",
+        [
+          "Superficie e perimetro di ogni stanza, e il totale.",
+          "Porte e finestre con parete, larghezza, altezza e davanzale.",
+          "Arredi uguali raggruppati: quanti sono e in quali stanze.",
+          "Liste esportabili in CSV per il preventivo."
+        ]
+      ],
+      [
+        "alert",
+        "Verifica",
+        [
+          "Avvisi mentre scrivi: arredi sovrapposti o che escono dalla stanza.",
+          "Un arredo dove si apre una porta o davanti a un varco.",
+          "Un mobile alto davanti a una finestra, una porta che non sta nella sua parete.",
+          "Il riepilogo delle verifiche entra nel documento."
+        ]
+      ],
+      [
+        "send",
+        "Consegna",
+        [
+          "PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.",
+          "Collegamento in sola lettura: il cliente vede e stampa il progetto senza account, e non vede il tuo testo.",
+          "Pianta in SVG per la stampa e per altri programmi."
+        ]
+      ],
+      [
+        "folder",
+        "Organizza",
+        [
+          "Progetti salvati in cartelle: cliente, immobile, stanza.",
+          "Uno stato per ogni progetto: bozza, da revisionare, in produzione, archiviato.",
+          "Ricerca in nomi, committenti, note e testi.",
+          "Venti versioni per progetto, da confrontare e riprendere. Cestino di trenta giorni.",
+          "In squadra: titolare, redattore, revisore. Storia e commenti su ogni progetto."
+        ]
+      ]
+    ],
+    "sign_h2": "Le verifiche aiutano. Il progetto è tuo.",
+    "caution": "Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.",
+    "contact_h2": "Vuoi usarlo sul tuo prossimo progetto?",
+    "contact_sub": "Scrivimi che lavori fai e cosa ti servirebbe: rispondo di persona.",
+    "label_name": "Come ti chiami",
+    "label_email": "La tua e-mail",
+    "label_message": "Cosa mi vuoi dire",
+    "label_button": "Manda",
+    "noscript": "Il modulo di contatto richiede JavaScript.",
+    "footer_owner": "TAD è un progetto MindContact di Luttino Roberto · P.IVA 10699860010",
+    "footer_tracking": "Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.",
+    "code": "# Bilocale: misure in centimetri, nord in alto\nstanza soggiorno \"Soggiorno\" 520x400\n  porta sud 90 a 380\n  finestra nord 160 a 300\n  divano 220x95 su ovest\n  tappeto 200x140 @ 150 130\n  tavolo 140x80 su est \"Pranzo\"\n  tv su nord a 60\n\nstanza camera \"Camera\" 380x400 a est di soggiorno\n  porta ovest 80 a 30\n  finestra est 140\n  letto su nord\n  comodino su ovest a 60\n  armadio 200x60 su ovest a -20\n",
+    "faq_h2": "Domande frequenti",
+    "faq": [
+      [
+        "Che cos’è TAD?",
+        "TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e arredamento. Descrivi gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi e il PDF con il tuo cartiglio."
+      ],
+      [
+        "Per chi è pensato?",
+        "Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici."
+      ],
+      [
+        "TAD verifica che il progetto rispetti le norme?",
+        "No. Le verifiche di TAD sono indicative: segnalano sviste come arredi sovrapposti o porte che non si aprono, e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme."
+      ],
+      [
+        "Devo installare qualcosa?",
+        "No. TAD si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser."
+      ],
+      [
+        "Devo scrivere tutto a mano?",
+        "No. Arredi, porte e finestre si spostano anche con il mouse, trascinandoli sulla pianta: TAD riscrive la riga per te e il testo resta l’unica fonte del progetto. Stanze e misure si scrivono."
+      ],
+      [
+        "Posso progettare una casa su più piani?",
+        "Sì. Una riga apre ogni piano e le stanze che seguono gli appartengono: ogni piano ha la sua pianta e il suo foglio nel PDF, e gli elenchi dicono a che piano sta ogni stanza."
+      ],
+      [
+        "Posso farmi aiutare dal mio assistente AI?",
+        "Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale che crei e ritiri dal profilo. L’assistente legge la guida al linguaggio, scrive e controlla il progetto con te, disegna la pianta e lo salva fra i tuoi progetti, con il tuo ruolo e nel tuo spazio di lavoro. Le verifiche restano indicative."
+      ],
+      [
+        "In quali formati posso esportare?",
+        "PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi."
+      ],
+      [
+        "Il cliente deve registrarsi per vedere il progetto?",
+        "No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo."
+      ],
+      [
+        "Dove stanno i miei dati?",
+        "Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche."
+      ]
+    ],
+    "og_alt": "TAD: il testo di un bilocale e la pianta in scala che ne esce",
+    "about": "TAD (Text-Aided Design) è un CAD a testo per interni e arredamento: si descrivono gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi, il PDF con cartiglio e una serie di avvisi indicativi."
+  },
+  "en": {
+    "title": "TAD — Write the home: plan, lists and PDF come from the text",
+    "description": "Text-driven CAD for interiors and furnishing: one line per room, door or item and you get the plan to scale, the areas, the list of items and the PDF with your title block.",
+    "nav_label": "Sections",
+    "nav_outputs": "What you get",
+    "nav_how": "How it works",
+    "nav_features": "Features",
+    "nav_contact": "Contact",
+    "theme_to_dark": "Switch to dark theme",
+    "theme_to_light": "Switch to light theme",
+    "cta_app": "Open the editor",
+    "cta_contact": "Write to me",
+    "app_soon_title": "Coming soon",
+    "app_soon_text": "The editor will be available soon.",
+    "app_soon_close": "Close",
+    "eyebrow": "sofa 220x95 on west",
+    "claims": [
+      "Write the home. <em>The plan draws itself.</em>",
+      "Interiors, <em>one line at a time.</em>",
+      "From text <em>to a plan to scale.</em>",
+      "Less mouse, <em>more projects.</em>"
+    ],
+    "lead": "TAD is the text-driven CAD for interiors and furnishing. Write one line per room, door or item: the plan to scale, the areas, the list of items and the PDF with your title block come from the text, always in step.",
+    "demo_text_title": "flat.txt",
+    "demo_schema_title": "plan",
+    "demo_alt": "Plan to scale of a living room and a bedroom with their furniture, generated from the text beside it",
+    "notice_where": "line 14",
+    "notice": "It is where the door on line 11 swings.",
+    "outputs_h2": "One text, every document of the project",
+    "outputs_sub": "You write them once. Change a line and they all follow.",
+    "outputs": [
+      [
+        "Plan to scale",
+        "Walls with their thickness, doors with their swing, windows and furniture: one plan per floor. Redrawn at every keystroke."
+      ],
+      [
+        "Rooms and openings",
+        "For each room its size, area and perimeter; doors and windows with wall, width and sill."
+      ],
+      [
+        "List of items",
+        "Equal items grouped, with sizes, quantity and the rooms they are in. Exported as CSV."
+      ],
+      [
+        "PDF with title block",
+        "Your firm's logo and data, customer, place, date and revision on every sheet."
+      ]
+    ],
+    "nav_offer": "Offer",
+    "offer_h2": "Launch offer",
+    "offer_sub": "For who comes now, while TAD grows.",
+    "offer_founders_tag": "Founders",
+    "offer_founders_title": "{freeMonths} months free, then {discountPercent}% off for good",
+    "offer_founders_text": "For the first {seats} who confirm their account: every feature.",
+    "offer_founders_limits": "Up to {maxProjects} projects and {maxSeats} people in the workspace.",
+    "offer_founders_tshirt": "At the first renewal after the {freeMonths} free months, a t-shirt as a gift.",
+    "offer_seats": "{left} of {seats} seats left",
+    "offer_cta": "Take your seat",
+    "offer_referral_tag": "Bring a colleague",
+    "offer_referral_title": "{months} months free each",
+    "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
+    "offer_note": "The free months count from when the service becomes a paid one.",
+    "how_h2": "From text to plan in three moves",
+    "how_sub": "No walls to drag, no furniture to line up with the mouse.",
+    "steps": [
+      [
+        "Write",
+        "Room, size, position: \"room kitchen 300x400 east of living\". In Italian or English, even mixed. Indentation says what is in which room."
+      ],
+      [
+        "Check",
+        "Notices follow you as you write: items that overlap or stick out of the room, doors that cannot open, covered windows."
+      ],
+      [
+        "Deliver",
+        "PDF with your title block, a read-only link for the customer, lists as CSV."
+      ]
+    ],
+    "features_h2": "Made for who furnishes interiors",
+    "features_sub": "Flats, homes on several floors, offices, shops: rooms side by side, doors and windows on the walls, furniture where you want it.",
+    "groups": [
+      [
+        "text",
+        "Write",
+        [
+          "Everyday words: room, door, window, bed, sofa, table. The Italian ones work the same.",
+          "Sizes in centimetres, or in metres and millimetres: 520x400, 5.2x4m.",
+          "Inline help, suggestions and a command menu always at the keyboard.",
+          "Blocks of lines to reuse and templates to start from: you write the usual kitchen once.",
+          "Your AI assistant writes with you: you connect it over MCP, it reads the guide, checks the project and saves it among yours."
+        ]
+      ],
+      [
+        "tree",
+        "Draw",
+        [
+          "The plan is born from the text and is to scale: it cannot fall behind.",
+          "Rooms go beside each other: \"east of living\". Walls come by themselves.",
+          "Items on a wall, in the middle or at coordinates; they turn by quarter turns.",
+          "Click a room or an item and you are back on its line.",
+          "Drag an item, a door or a window on the plan: its line rewrites itself. Double click and the item turns.",
+          "Homes on several floors: one line opens the floor, each floor has its own plan."
+        ]
+      ],
+      [
+        "file",
+        "Count",
+        [
+          "Area and perimeter of each room, and the total.",
+          "Doors and windows with wall, width, height and sill.",
+          "Equal items grouped: how many and in which rooms.",
+          "Lists exported as CSV for the quote."
+        ]
+      ],
+      [
+        "alert",
+        "Check",
+        [
+          "Notices as you write: items that overlap or stick out of the room.",
+          "An item where a door swings or in front of an opening.",
+          "A tall cabinet in front of a window, a door that does not fit its wall.",
+          "The summary of the checks goes into the document."
+        ]
+      ],
+      [
+        "send",
+        "Deliver",
+        [
+          "PDF on A4 sheets with title block: you set your firm once, it ends up on every document.",
+          "Read-only link: the customer sees and prints the project with no account, and does not see your text.",
+          "The plan as SVG for print and for other programs."
+        ]
+      ],
+      [
+        "folder",
+        "Organise",
+        [
+          "Projects saved in folders: customer, property, room.",
+          "A state for each project: draft, in review, in production, archived.",
+          "Search in names, customers, notes and texts.",
+          "Twenty versions per project, to compare and take back. A thirty-day bin.",
+          "As a team: owner, editor, reviewer. History and comments on every project."
+        ]
+      ]
+    ],
+    "sign_h2": "The checks help. The design is yours.",
+    "caution": "TAD's checks are indicative: they help not to forget anything while writing, they work on the sizes you enter and replace neither a survey, nor a designer, nor the verifications required by building, safety and accessibility rules.",
+    "contact_h2": "Want to use it on your next project?",
+    "contact_sub": "Tell me what work you do and what you would need: I answer in person.",
+    "label_name": "Your name",
+    "label_email": "Your email",
+    "label_message": "What you want to tell me",
+    "label_button": "Send",
+    "noscript": "The contact form needs JavaScript.",
+    "footer_owner": "TAD is a MindContact project by Luttino Roberto · VAT IT10699860010",
+    "footer_tracking": "No cookies, no tracking. Fonts and images served from here.",
+    "code": "# One-bedroom flat: sizes in centimetres, north at the top\nroom living \"Living room\" 520x400\n  door south 90 at 380\n  window north 160 at 300\n  sofa 220x95 on west\n  rug 200x140 @ 150 130\n  table 140x80 on east \"Dining\"\n  tv on north at 60\n\nroom bedroom \"Bedroom\" 380x400 east of living\n  door west 80 at 30\n  window east 140\n  bed on north\n  nightstand on west at 60\n  wardrobe 200x60 on west at -20\n",
+    "faq_h2": "Frequently asked questions",
+    "faq": [
+      [
+        "What is TAD?",
+        "TAD (Text-Aided Design) is a text-driven CAD, deliberately simple, for interiors and furnishing. You describe the rooms one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items and the PDF with your title block."
+      ],
+      [
+        "Who is it for?",
+        "For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians."
+      ],
+      [
+        "Does TAD verify that the design complies with the rules?",
+        "No. TAD's checks are indicative: they flag slips such as overlapping items or doors that cannot open, and replace neither a survey, nor a designer, nor the verifications required by the rules."
+      ],
+      [
+        "Do I have to install anything?",
+        "No. TAD is used from the browser, on computers and tablets, with your own account. Who wants can install it as an app from the browser."
+      ],
+      [
+        "Do I have to write everything by hand?",
+        "No. Items, doors and windows can also be moved with the mouse, by dragging them on the plan: TAD rewrites the line for you and the text stays the only source of the project. Rooms and sizes are written."
+      ],
+      [
+        "Can I design a home on several floors?",
+        "Yes. One line opens each floor and the rooms that follow belong to it: each floor has its own plan and its own sheet in the PDF, and the lists say which floor each room is on."
+      ],
+      [
+        "Can my AI assistant help me?",
+        "Yes. TAD has an MCP server: you connect your assistant (Claude and the other MCP clients) with a personal token you make and withdraw from the profile. The assistant reads the guide to the language, writes and checks the project with you, draws the plan and saves it among your projects, with your role and in your workspace. The checks stay indicative."
+      ],
+      [
+        "Which formats can I export?",
+        "PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items."
+      ],
+      [
+        "Does the customer have to sign up to see the project?",
+        "No. You send a read-only link: they see and print the project with no account, and do not see your text."
+      ],
+      [
+        "Where is my data?",
+        "On servers in Italy. The texts of the projects stay yours: you export and delete them when you want. The site and the app use no tracking cookies or statistics."
+      ]
+    ],
+    "og_alt": "TAD: the text of a flat and the plan to scale that comes out of it",
+    "about": "TAD (Text-Aided Design) is a text-driven CAD for interiors and furnishing: the rooms are described one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items, the PDF with title block and a set of indicative notices."
+  }
+}
