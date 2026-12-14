@@ -15,9 +15,9 @@ Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si s
 
 1. Scrivi: Stanza, misure, posizione: «stanza cucina 300x400 a est di soggiorno». In italiano o in inglese, anche mescolati. Il rientro dice cosa sta in quale stanza.
 2. Controlla: Gli avvisi ti seguono mentre scrivi: arredi che si sovrappongono o escono dalla stanza, porte che non si aprono, finestre coperte.
-3. Consegna: PDF con il tuo cartiglio, collegamento in sola lettura per il cliente, elenchi in CSV.
+3. Consegna: PDF da stampare, collegamento in sola lettura per chi vuoi tu, elenchi in CSV.
 
-## Fatto per chi gli interni li arreda
+## Per casa tua, per gioco, per lavoro
 
 ### Scrivi
 
@@ -52,8 +52,8 @@ Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si s
 
 ### Consegna
 
-- PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.
-- Collegamento in sola lettura: il cliente vede e stampa il progetto senza account, e non vede il tuo testo.
+- PDF su fogli A4 con cartiglio: se lo usi per lavoro, la tua impresa la imposti una volta e finisce su ogni documento.
+- Collegamento in sola lettura: chi lo riceve vede e stampa il progetto senza account, e non vede il tuo testo.
 - Pianta in SVG per la stampa e per altri programmi.
 
 ### Organizza
@@ -76,7 +76,7 @@ TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e a
 
 ### Per chi è pensato?
 
-Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.
+Per tutti. Per chi arreda o ripensa casa sua e vuole vedere se il divano ci sta, per chi si diverte a progettare interni e per chi lo fa di mestiere: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.
 
 ### TAD verifica che il progetto rispetti le norme?
 
@@ -102,9 +102,9 @@ Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client
 
 PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi.
 
-### Il cliente deve registrarsi per vedere il progetto?
+### Chi riceve il progetto deve registrarsi per vederlo?
 
-No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo.
+No. Mandi un collegamento in sola lettura: chi lo apre vede e stampa il progetto senza account, e non vede il tuo testo.
 
 ### Dove stanno i miei dati?
 
@@ -121,9 +121,9 @@ Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli
 
 1. Write: Room, size, position: "room kitchen 300x400 east of living". In Italian or English, even mixed. Indentation says what is in which room.
 2. Check: Notices follow you as you write: items that overlap or stick out of the room, doors that cannot open, covered windows.
-3. Deliver: PDF with your title block, a read-only link for the customer, lists as CSV.
+3. Deliver: PDF to print, a read-only link for whoever you want, lists as CSV.
 
-## Made for who furnishes interiors
+## For your home, for fun, for work
 
 ### Write
 
@@ -158,8 +158,8 @@ Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli
 
 ### Deliver
 
-- PDF on A4 sheets with title block: you set your firm once, it ends up on every document.
-- Read-only link: the customer sees and prints the project with no account, and does not see your text.
+- PDF on A4 sheets with title block: if you use it for work, you set your firm once and it ends up on every document.
+- Read-only link: whoever receives it sees and prints the project with no account, and does not see your text.
 - The plan as SVG for print and for other programs.
 
 ### Organise
@@ -182,7 +182,7 @@ TAD (Text-Aided Design) is a text-driven CAD, deliberately simple, for interiors
 
 ### Who is it for?
 
-For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians.
+For everyone. For people furnishing or rethinking their own home who want to see whether the sofa fits, for people who enjoy designing interiors and for people who do it for a living: interior designers, furnishers, furniture retailers, technicians.
 
 ### Does TAD verify that the design complies with the rules?
 
@@ -208,9 +208,9 @@ Yes. TAD has an MCP server: you connect your assistant (Claude and the other MCP
 
 PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items.
 
-### Does the customer have to sign up to see the project?
+### Does whoever receives the project have to sign up to see it?
 
-No. You send a read-only link: they see and print the project with no account, and do not see your text.
+No. You send a read-only link: whoever opens it sees and prints the project with no account, and does not see your text.
 
 ### Where is my data?
 

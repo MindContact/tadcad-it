@@ -28,8 +28,8 @@ ICONS = {
     "folder": "M3 7h6l2 2h10v10H3zM3 11h18",
 }
 
-# Where the site will be published: every absolute address (canonical, share image, sitemap,
-# llms.txt) starts here. No domain is chosen yet: this is a placeholder on a reserved name.
+# Where the site is published: every absolute address (canonical, share image, sitemap,
+# llms.txt) starts here.
 SITE_URL = "https://tadcad.it"
 PAGES = {"it": f"{SITE_URL}/", "en": f"{SITE_URL}/en/"}
 LOCALES = {"it": "it_IT", "en": "en_GB"}

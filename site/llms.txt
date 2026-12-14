@@ -12,14 +12,14 @@ Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si s
 ## Domande frequenti
 
 - Che cos’è TAD? TAD (Text-Aided Design) è un CAD a testo, volutamente semplice, per interni e arredamento. Descrivi gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi e il PDF con il tuo cartiglio.
-- Per chi è pensato? Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.
+- Per chi è pensato? Per tutti. Per chi arreda o ripensa casa sua e vuole vedere se il divano ci sta, per chi si diverte a progettare interni e per chi lo fa di mestiere: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici.
 - TAD verifica che il progetto rispetti le norme? No. Le verifiche di TAD sono indicative: segnalano sviste come arredi sovrapposti o porte che non si aprono, e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme.
 - Devo installare qualcosa? No. TAD si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser.
 - Devo scrivere tutto a mano? No. Arredi, porte e finestre si spostano anche con il mouse, trascinandoli sulla pianta: TAD riscrive la riga per te e il testo resta l’unica fonte del progetto. Stanze e misure si scrivono.
 - Posso progettare una casa su più piani? Sì. Una riga apre ogni piano e le stanze che seguono gli appartengono: ogni piano ha la sua pianta e il suo foglio nel PDF, e gli elenchi dicono a che piano sta ogni stanza.
 - Posso farmi aiutare dal mio assistente AI? Sì. TAD ha un server MCP: colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale che crei e ritiri dal profilo. L’assistente legge la guida al linguaggio, scrive e controlla il progetto con te, disegna la pianta e lo salva fra i tuoi progetti, con il tuo ruolo e nel tuo spazio di lavoro. Le verifiche restano indicative.
 - In quali formati posso esportare? PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi.
-- Il cliente deve registrarsi per vedere il progetto? No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo.
+- Chi riceve il progetto deve registrarsi per vederlo? No. Mandi un collegamento in sola lettura: chi lo apre vede e stampa il progetto senza account, e non vede il tuo testo.
 - Dove stanno i miei dati? Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche.
 
 ## Optional

@@ -21,7 +21,7 @@
       "Dal testo <em>alla pianta in scala.</em>",
       "Meno mouse, <em>più progetti.</em>"
     ],
-    "lead": "TAD è il CAD a testo per interni e arredamento. Scrivi una riga per stanza, porta o arredo: pianta in scala, superfici, elenco degli arredi e PDF con il tuo cartiglio escono dal testo, sempre allineati.",
+    "lead": "TAD è il CAD a testo per interni e arredamento, per tutti: per chi arreda casa sua, per chi ci gioca e per chi lo fa di mestiere. Scrivi una riga per stanza, porta o arredo: pianta in scala, superfici, elenco degli arredi e PDF escono dal testo, sempre allineati.",
     "demo_text_title": "bilocale.txt",
     "demo_schema_title": "pianta",
     "demo_alt": "Pianta in scala di un soggiorno e di una camera con i loro arredi, generata dal testo a fianco",
@@ -57,9 +57,9 @@
     "offer_founders_tshirt": "Al primo rinnovo dopo i {freeMonths} mesi gratis, una maglietta in omaggio.",
     "offer_seats": "Restano {left} posti su {seats}",
     "offer_cta": "Prendi il tuo posto",
-    "offer_referral_tag": "Porta un collega",
+    "offer_referral_tag": "Porta un amico",
     "offer_referral_title": "{months} mesi gratis a testa",
-    "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
+    "offer_referral_text": "Quando ti registri ricevi un collegamento da girare agli amici. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
     "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
     "how_h2": "Dal testo alla pianta in tre mosse",
     "how_sub": "Niente muri da trascinare, niente arredi da allineare con il mouse.",
@@ -74,10 +74,10 @@
       ],
       [
         "Consegna",
-        "PDF con il tuo cartiglio, collegamento in sola lettura per il cliente, elenchi in CSV."
+        "PDF da stampare, collegamento in sola lettura per chi vuoi tu, elenchi in CSV."
       ]
     ],
-    "features_h2": "Fatto per chi gli interni li arreda",
+    "features_h2": "Per casa tua, per gioco, per lavoro",
     "features_sub": "Appartamenti, case su più piani, uffici, negozi: stanze affiancate, porte e finestre sulle pareti, arredi dove li vuoi.",
     "groups": [
       [
@@ -127,8 +127,8 @@
         "send",
         "Consegna",
         [
-          "PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.",
-          "Collegamento in sola lettura: il cliente vede e stampa il progetto senza account, e non vede il tuo testo.",
+          "PDF su fogli A4 con cartiglio: se lo usi per lavoro, la tua impresa la imposti una volta e finisce su ogni documento.",
+          "Collegamento in sola lettura: chi lo riceve vede e stampa il progetto senza account, e non vede il tuo testo.",
           "Pianta in SVG per la stampa e per altri programmi."
         ]
       ],
@@ -147,13 +147,13 @@
     "sign_h2": "Le verifiche aiutano. Il progetto è tuo.",
     "caution": "Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.",
     "contact_h2": "Vuoi usarlo sul tuo prossimo progetto?",
-    "contact_sub": "Scrivimi che lavori fai e cosa ti servirebbe: rispondo di persona.",
+    "contact_sub": "Scrivimi cosa vorresti disegnare e cosa ti servirebbe: rispondo di persona.",
     "label_name": "Come ti chiami",
     "label_email": "La tua e-mail",
     "label_message": "Cosa mi vuoi dire",
     "label_button": "Manda",
     "noscript": "Il modulo di contatto richiede JavaScript.",
-    "footer_owner": "TAD è un progetto MindContact di Luttino Roberto · P.IVA 10699860010",
+    "footer_owner": "TAD è un progetto MindContact di Luttino Roberto · P.IVA 10699860010 · REA TO-1229762",
     "footer_tracking": "Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.",
     "code": "# Bilocale: misure in centimetri, nord in alto\nstanza soggiorno \"Soggiorno\" 520x400\n  porta sud 90 a 380\n  finestra nord 160 a 300\n  divano 220x95 su ovest\n  tappeto 200x140 @ 150 130\n  tavolo 140x80 su est \"Pranzo\"\n  tv su nord a 60\n\nstanza camera \"Camera\" 380x400 a est di soggiorno\n  porta ovest 80 a 30\n  finestra est 140\n  letto su nord\n  comodino su ovest a 60\n  armadio 200x60 su ovest a -20\n",
     "faq_h2": "Domande frequenti",
@@ -164,7 +164,7 @@
       ],
       [
         "Per chi è pensato?",
-        "Per chi progetta e arreda interni per lavoro: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici."
+        "Per tutti. Per chi arreda o ripensa casa sua e vuole vedere se il divano ci sta, per chi si diverte a progettare interni e per chi lo fa di mestiere: progettisti d’interni, arredatori, rivenditori di arredamento, tecnici."
       ],
       [
         "TAD verifica che il progetto rispetti le norme?",
@@ -191,8 +191,8 @@
         "PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze, aperture e arredi."
       ],
       [
-        "Il cliente deve registrarsi per vedere il progetto?",
-        "No. Gli mandi un collegamento in sola lettura: vede e stampa il progetto senza account, e non vede il tuo testo."
+        "Chi riceve il progetto deve registrarsi per vederlo?",
+        "No. Mandi un collegamento in sola lettura: chi lo apre vede e stampa il progetto senza account, e non vede il tuo testo."
       ],
       [
         "Dove stanno i miei dati?",
@@ -224,7 +224,7 @@
       "From text <em>to a plan to scale.</em>",
       "Less mouse, <em>more projects.</em>"
     ],
-    "lead": "TAD is the text-driven CAD for interiors and furnishing. Write one line per room, door or item: the plan to scale, the areas, the list of items and the PDF with your title block come from the text, always in step.",
+    "lead": "TAD is the text-driven CAD for interiors and furnishing, for everyone: for people furnishing their own home, for people who play with it and for people who do it for a living. Write one line per room, door or item: the plan to scale, the areas, the list of items and the PDF come from the text, always in step.",
     "demo_text_title": "flat.txt",
     "demo_schema_title": "plan",
     "demo_alt": "Plan to scale of a living room and a bedroom with their furniture, generated from the text beside it",
@@ -260,9 +260,9 @@
     "offer_founders_tshirt": "At the first renewal after the {freeMonths} free months, a t-shirt as a gift.",
     "offer_seats": "{left} of {seats} seats left",
     "offer_cta": "Take your seat",
-    "offer_referral_tag": "Bring a colleague",
+    "offer_referral_tag": "Bring a friend",
     "offer_referral_title": "{months} months free each",
-    "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
+    "offer_referral_text": "When you sign up you get a link to pass on to friends. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
     "offer_note": "The free months count from when the service becomes a paid one.",
     "how_h2": "From text to plan in three moves",
     "how_sub": "No walls to drag, no furniture to line up with the mouse.",
@@ -277,10 +277,10 @@
       ],
       [
         "Deliver",
-        "PDF with your title block, a read-only link for the customer, lists as CSV."
+        "PDF to print, a read-only link for whoever you want, lists as CSV."
       ]
     ],
-    "features_h2": "Made for who furnishes interiors",
+    "features_h2": "For your home, for fun, for work",
     "features_sub": "Flats, homes on several floors, offices, shops: rooms side by side, doors and windows on the walls, furniture where you want it.",
     "groups": [
       [
@@ -330,8 +330,8 @@
         "send",
         "Deliver",
         [
-          "PDF on A4 sheets with title block: you set your firm once, it ends up on every document.",
-          "Read-only link: the customer sees and prints the project with no account, and does not see your text.",
+          "PDF on A4 sheets with title block: if you use it for work, you set your firm once and it ends up on every document.",
+          "Read-only link: whoever receives it sees and prints the project with no account, and does not see your text.",
           "The plan as SVG for print and for other programs."
         ]
       ],
@@ -350,13 +350,13 @@
     "sign_h2": "The checks help. The design is yours.",
     "caution": "TAD's checks are indicative: they help not to forget anything while writing, they work on the sizes you enter and replace neither a survey, nor a designer, nor the verifications required by building, safety and accessibility rules.",
     "contact_h2": "Want to use it on your next project?",
-    "contact_sub": "Tell me what work you do and what you would need: I answer in person.",
+    "contact_sub": "Tell me what you would like to draw and what you would need: I answer in person.",
     "label_name": "Your name",
     "label_email": "Your email",
     "label_message": "What you want to tell me",
     "label_button": "Send",
     "noscript": "The contact form needs JavaScript.",
-    "footer_owner": "TAD is a MindContact project by Luttino Roberto · VAT IT10699860010",
+    "footer_owner": "TAD is a MindContact project by Luttino Roberto · VAT IT10699860010 · REA TO-1229762",
     "footer_tracking": "No cookies, no tracking. Fonts and images served from here.",
     "code": "# One-bedroom flat: sizes in centimetres, north at the top\nroom living \"Living room\" 520x400\n  door south 90 at 380\n  window north 160 at 300\n  sofa 220x95 on west\n  rug 200x140 @ 150 130\n  table 140x80 on east \"Dining\"\n  tv on north at 60\n\nroom bedroom \"Bedroom\" 380x400 east of living\n  door west 80 at 30\n  window east 140\n  bed on north\n  nightstand on west at 60\n  wardrobe 200x60 on west at -20\n",
     "faq_h2": "Frequently asked questions",
@@ -367,7 +367,7 @@
       ],
       [
         "Who is it for?",
-        "For people who design and furnish interiors for work: interior designers, furnishers, furniture retailers, technicians."
+        "For everyone. For people furnishing or rethinking their own home who want to see whether the sofa fits, for people who enjoy designing interiors and for people who do it for a living: interior designers, furnishers, furniture retailers, technicians."
       ],
       [
         "Does TAD verify that the design complies with the rules?",
@@ -394,8 +394,8 @@
         "PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms, openings and items."
       ],
       [
-        "Does the customer have to sign up to see the project?",
-        "No. You send a read-only link: they see and print the project with no account, and do not see your text."
+        "Does whoever receives the project have to sign up to see it?",
+        "No. You send a read-only link: whoever opens it sees and prints the project with no account, and does not see your text."
       ],
       [
         "Where is my data?",
