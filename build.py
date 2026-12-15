@@ -33,6 +33,9 @@ ICONS = {
 SITE_URL = "https://tadcad.it"
 PAGES = {"it": f"{SITE_URL}/", "en": f"{SITE_URL}/en/"}
 LOCALES = {"it": "it_IT", "en": "en_GB"}
+# The day the promo video in site/assets was made, and how long it lasts: search engines ask for both.
+VIDEO_DATE = "2026-12-15"
+VIDEO_DURATION = "PT38S"
 OWNER = {"@type": "Organization", "@id": "https://mindcontact.net/#organization", "name": "MindContact", "url": "https://mindcontact.net/"}
 
 
@@ -60,6 +63,17 @@ def schema(lang: str, texts: dict) -> str:
             "image": f"{SITE_URL}/assets/og-{lang}.png",
             "featureList": [plain(title) for title, _ in texts["outputs"]],
             "publisher": {"@id": OWNER["@id"]},
+        },
+        {
+            "@type": "VideoObject",
+            "@id": f"{url}#video",
+            "name": texts["video_label"],
+            "description": texts["video_sub"],
+            "thumbnailUrl": f"{SITE_URL}/assets/video-poster.jpg",
+            "contentUrl": f"{SITE_URL}/assets/tad-promo.mp4",
+            "uploadDate": VIDEO_DATE,
+            "duration": VIDEO_DURATION,
+            "inLanguage": "it",
         },
         {
             "@type": "FAQPage",
@@ -196,7 +210,7 @@ def render(template: str, lang: str, texts: dict) -> str:
     values["demo_width"], values["demo_height"] = str(demo_width), str(demo_height)
     values["schema"] = schema(lang, texts)
     values["faq"] = "\n".join(f"          <details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in texts["faq"])
-    for key in ("eyebrow", "description", "demo_alt", "og_alt"):
+    for key in ("eyebrow", "description", "demo_alt", "og_alt", "video_label"):
         values[key] = html.escape(texts[key])
     values["steps"] = "\n".join(
         f"          <li><b>{i}</b><h3>{title}</h3><p>{text}</p></li>"

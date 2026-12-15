@@ -253,7 +253,11 @@
     "plans_note": "Ti registri e provi Monolocale per 7 giorni, senza carta. Monolocale e Trilocale li compri sulla pagina di Stripe, che vende e fattura: prima di pagare vedi il totale con l’IVA. Rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi progetti e scarichi pianta, elenchi e PDF.",
     "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.",
     "plans_wait": "In vendita quando i posti fondatore sono finiti.",
-    "plans_wait_link": "Adesso c’è l’offerta fondatori"
+    "plans_wait_link": "Adesso c’è l’offerta fondatori",
+    "nav_video": "Video",
+    "video_h2": "Guardalo in quaranta secondi",
+    "video_sub": "Un bilocale scritto riga per riga: la pianta che cresce, un avviso che compare, un comodino trascinato fuori dalla porta, gli elenchi di stanze e arredi.",
+    "video_label": "Video: TAD in quaranta secondi"
   },
   "en": {
     "title": "TAD — Write the home: plan, lists and PDF come from the text",
@@ -509,6 +513,10 @@
     "plans_note": "You sign up and try Studio flat for 7 days, no card asked. Studio flat and Three-room flat are bought on Stripe’s page, which sells and invoices: before paying you see the total with VAT. Automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your projects and download plan, lists and PDF.",
     "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.",
     "plans_wait": "On sale once the founder seats are all taken.",
-    "plans_wait_link": "Right now there is the founders’ offer"
+    "plans_wait_link": "Right now there is the founders’ offer",
+    "nav_video": "Video",
+    "video_h2": "Watch it in forty seconds",
+    "video_sub": "A one-bedroom flat written line by line: the plan growing, a notice appearing, a nightstand dragged out of a door’s way, the lists of rooms and items. Captions in Italian.",
+    "video_label": "Video: TAD in forty seconds"
   }
 }

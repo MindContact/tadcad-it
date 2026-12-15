@@ -54,6 +54,7 @@
       </a>
       <nav class="nav" aria-label="{{nav_label}}">
         <a href="#offer" data-offer hidden>{{nav_offer}}</a>
+        <a href="#video">{{nav_video}}</a>
         <a href="#outputs">{{nav_outputs}}</a>
         <a href="#how">{{nav_how}}</a>
         <a href="#features">{{nav_features}}</a>
@@ -121,6 +122,17 @@
         </div>
         <!-- About the months earned by inviting: said only once invitations have started. -->
         <p class="caution" data-offer-if="active" hidden>{{offer_note}}</p>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="wrap">
+        <h2>{{video_h2}}</h2>
+        <p class="sub">{{video_sub}}</p>
+        <!-- Nothing is downloaded until the visitor presses play. -->
+        <video class="promo" controls playsinline preload="none" width="1920" height="1080" poster="{{base}}assets/video-poster.jpg" aria-label="{{video_label}}">
+          <source src="{{base}}assets/tad-promo.mp4" type="video/mp4">
+        </video>
       </div>
     </section>
 

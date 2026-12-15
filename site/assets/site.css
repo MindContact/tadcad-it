@@ -169,6 +169,7 @@ a {
 }
 
 .nav a {
+  white-space: nowrap;
   color: var(--muted);
   font-size: 0.95rem;
   text-decoration: none;
@@ -546,11 +547,14 @@ footer p {
   }
 }
 
-@media (min-width: 900px) {
+/* Seven sections in the bar while the offer is on: shown only where they fit on one line. */
+@media (min-width: 1100px) {
   .nav {
     display: flex;
   }
+}
 
+@media (min-width: 900px) {
   .hero {
     padding: 5rem 0 4rem;
   }
@@ -816,6 +820,19 @@ dialog button {
   min-width: 0;
   object-fit: contain;
   object-position: center top;
+}
+
+/* The video: as wide as the text column allows, never taller than the screen. */
+.promo {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  max-height: 80vh;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0b1017;
+  box-shadow: var(--shadow);
 }
 
 /* Questions and answers: closed at first, all in the page for who searches. */
