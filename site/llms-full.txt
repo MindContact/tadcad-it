@@ -59,6 +59,7 @@ Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si s
 ### Organizza
 
 - Progetti salvati in cartelle: cliente, immobile, stanza.
+- Sei esempi pronti da guardare in anteprima e da cui partire: bilocale, studio, casa su due piani, monolocale, camera d’albergo, piccolo ufficio.
 - Uno stato per ogni progetto: bozza, da revisionare, in produzione, archiviato.
 - Ricerca in nomi, committenti, note e testi.
 - Venti versioni per progetto, da confrontare e riprendere. Cestino di trenta giorni.
@@ -181,6 +182,7 @@ Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli
 ### Organise
 
 - Projects saved in folders: customer, property, room.
+- Six ready-made examples to preview and start from: one-bedroom flat, home office, two-storey house, studio flat, hotel room, small office.
 - A state for each project: draft, in review, in production, archived.
 - Search in names, customers, notes and texts.
 - Twenty versions per project, to compare and take back. A thirty-day bin.
