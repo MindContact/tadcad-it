@@ -52,14 +52,14 @@
     "offer_sub": "Per chi arriva adesso, mentre TAD cresce.",
     "offer_founders_tag": "Fondatori",
     "offer_founders_title": "{freeMonths} mesi gratis, poi {discountPercent}% di sconto per sempre",
-    "offer_founders_text": "Per i primi {seats} che confermano l’account: tutte le funzionalità.",
+    "offer_founders_text": "Per i primi {seats} che confermano l’account: tutte le funzionalità. I mesi gratis partono dal giorno in cui ti abboni.",
     "offer_founders_limits": "Fino a {maxProjects} progetti e {maxSeats} persone nello spazio di lavoro.",
     "offer_seats": "Restano {left} posti su {seats}",
     "offer_cta": "Prendi il tuo posto",
     "offer_referral_tag": "Porta un amico",
     "offer_referral_title": "{months} mesi gratis a testa",
     "offer_referral_text": "Quando ti registri ricevi un collegamento da girare agli amici. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
-    "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
+    "offer_note": "I mesi gratis si contano dal giorno in cui ti abboni.",
     "how_h2": "Dal testo alla pianta in tre mosse",
     "how_sub": "Niente muri da trascinare, niente arredi da allineare con il mouse.",
     "steps": [
@@ -194,12 +194,65 @@
         "No. Mandi un collegamento in sola lettura: chi lo apre vede e stampa il progetto senza account, e non vede il tuo testo."
       ],
       [
+        "Quanto costa?",
+        "Monolocale costa 9 € al mese o 90 € all’anno, Trilocale 19 € al mese o 190 € all’anno, più IVA: cambiano solo quanti progetti salvi e quante persone lavorano con te. I primi 7 giorni sono di prova, senza carta. Paghi sulla pagina di Stripe e disdici quando vuoi."
+      ],
+      [
         "Dove stanno i miei dati?",
         "Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche."
       ]
     ],
     "og_alt": "TAD: il testo di un bilocale e la pianta in scala che ne esce",
-    "about": "TAD (Text-Aided Design) è un CAD a testo per interni e arredamento: si descrivono gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi, il PDF con cartiglio e una serie di avvisi indicativi."
+    "about": "TAD (Text-Aided Design) è un CAD a testo per interni e arredamento: si descrivono gli ambienti una riga per stanza, porta o arredo e dal testo escono la pianta in scala, gli elenchi di stanze, aperture e arredi, il PDF con cartiglio e una serie di avvisi indicativi.",
+    "nav_plans": "Prezzi",
+    "plans_h2": "Tre piani, tutte le funzioni",
+    "plans_sub": "Cambia solo quanti progetti salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.",
+    "plans": [
+      {
+        "name": "Monolocale",
+        "price": "9 €",
+        "per": "al mese",
+        "alt": "oppure 90 € all’anno",
+        "items": [
+          "Fino a 10 progetti",
+          "Una persona",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup"
+      },
+      {
+        "name": "Trilocale",
+        "price": "19 €",
+        "per": "al mese",
+        "alt": "oppure 190 € all’anno",
+        "items": [
+          "Fino a 300 progetti",
+          "Fino a 5 persone",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Villa",
+        "price": "Su misura",
+        "per": "",
+        "alt": "per studi, negozi e squadre con tanti progetti",
+        "items": [
+          "Progetti senza limite",
+          "Persone senza limite",
+          "Condizioni e fattura concordate"
+        ],
+        "cta": "Scrivimi",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "Ti registri e provi Monolocale per 7 giorni, senza carta. Monolocale e Trilocale li compri sulla pagina di Stripe, che vende e fattura: prima di pagare vedi il totale con l’IVA. Rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi progetti e scarichi pianta, elenchi e PDF.",
+    "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.",
+    "plans_wait": "In vendita quando i posti fondatore sono finiti.",
+    "plans_wait_link": "Adesso c’è l’offerta fondatori"
   },
   "en": {
     "title": "TAD — Write the home: plan, lists and PDF come from the text",
@@ -254,14 +307,14 @@
     "offer_sub": "For who comes now, while TAD grows.",
     "offer_founders_tag": "Founders",
     "offer_founders_title": "{freeMonths} months free, then {discountPercent}% off for good",
-    "offer_founders_text": "For the first {seats} who confirm their account: every feature.",
+    "offer_founders_text": "For the first {seats} who confirm their account: every feature. The free months start on the day you subscribe.",
     "offer_founders_limits": "Up to {maxProjects} projects and {maxSeats} people in the workspace.",
     "offer_seats": "{left} of {seats} seats left",
     "offer_cta": "Take your seat",
     "offer_referral_tag": "Bring a friend",
     "offer_referral_title": "{months} months free each",
     "offer_referral_text": "When you sign up you get a link to pass on to friends. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
-    "offer_note": "The free months count from when the service becomes a paid one.",
+    "offer_note": "The free months count from the day you subscribe.",
     "how_h2": "From text to plan in three moves",
     "how_sub": "No walls to drag, no furniture to line up with the mouse.",
     "steps": [
@@ -396,11 +449,64 @@
         "No. You send a read-only link: whoever opens it sees and prints the project with no account, and does not see your text."
       ],
       [
+        "How much does it cost?",
+        "Studio flat costs €9 a month or €90 a year, Three-room flat €19 a month or €190 a year, plus VAT: only how many projects you save and how many people work with you changes. The first 7 days are a trial, no card asked. You pay on Stripe’s page and cancel whenever you like."
+      ],
+      [
         "Where is my data?",
         "On servers in Italy. The texts of the projects stay yours: you export and delete them when you want. The site and the app use no tracking cookies or statistics."
       ]
     ],
     "og_alt": "TAD: the text of a flat and the plan to scale that comes out of it",
-    "about": "TAD (Text-Aided Design) is a text-driven CAD for interiors and furnishing: the rooms are described one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items, the PDF with title block and a set of indicative notices."
+    "about": "TAD (Text-Aided Design) is a text-driven CAD for interiors and furnishing: the rooms are described one line per room, door or item and from the text come the plan to scale, the lists of rooms, openings and items, the PDF with title block and a set of indicative notices.",
+    "nav_plans": "Pricing",
+    "plans_h2": "Three plans, every feature",
+    "plans_sub": "Only how many projects you save and how many people work with you changes. Prices exclude VAT.",
+    "plans": [
+      {
+        "name": "Studio flat",
+        "price": "€9",
+        "per": "a month",
+        "alt": "or €90 a year",
+        "items": [
+          "Up to 10 projects",
+          "One person",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup"
+      },
+      {
+        "name": "Three-room flat",
+        "price": "€19",
+        "per": "a month",
+        "alt": "or €190 a year",
+        "items": [
+          "Up to 300 projects",
+          "Up to 5 people",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Villa",
+        "price": "Tailored",
+        "per": "",
+        "alt": "for studios, shops and teams with many projects",
+        "items": [
+          "No limit on projects",
+          "No limit on people",
+          "Terms and invoice agreed with you"
+        ],
+        "cta": "Write to me",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "You sign up and try Studio flat for 7 days, no card asked. Studio flat and Three-room flat are bought on Stripe’s page, which sells and invoices: before paying you see the total with VAT. Automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your projects and download plan, lists and PDF.",
+    "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.",
+    "plans_wait": "On sale once the founder seats are all taken.",
+    "plans_wait_link": "Right now there is the founders’ offer"
   }
 }

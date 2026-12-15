@@ -42,7 +42,7 @@ def plain(text: str) -> str:
 
 
 def schema(lang: str, texts: dict) -> str:
-    """What the page is about, for search engines and assistants: no prices and no ratings, there are none."""
+    """What the page is about, for search engines and assistants: no prices (they are copy on the page) and no ratings, there are none."""
     url = PAGES[lang]
     graph = [
         OWNER,
@@ -83,6 +83,9 @@ def llms(texts: dict, full: bool) -> str:
             out += [f"## {plain(t['features_h2'])}", ""]
             for _, title, items in t["groups"]:
                 out += [f"### {plain(title)}", ""] + [f"- {plain(item)}" for item in items] + [""]
+            out += [f"## {plain(t['plans_h2'])}", "", plain(t["plans_sub"]), ""]
+            out += [f"- {p['name']}: {' '.join(x for x in (p['price'], p['per'], p['alt']) if x)}. {'; '.join(p['items'])}." for p in t["plans"]]
+            out += ["", plain(t["plans_note"]), "", plain(t["plans_direct"]), ""]
             out += [f"## {plain(t['sign_h2'])}", "", plain(t["caution"]), ""]
             out += [f"## {t['faq_h2']}", ""]
             for q, a in t["faq"]:
@@ -213,6 +216,22 @@ def render(template: str, lang: str, texts: dict) -> str:
         f'          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONS[icon]}"/></svg>'
         f"<h3>{title}</h3><ul>" + "".join(f"<li>{item}</li>" for item in items) + "</ul></li>"
         for icon, title, items in texts["groups"]
+    )
+    # A plan: its name, what it costs, what it holds, and where its button goes (the app, or the contact form).
+    # The plans that are bought (not the one asked by writing) are marked: they are not on sale while founder seats are left.
+    values["plans"] = "\n".join(
+        f'          <article class="plan-card{" main" if plan.get("main") else ""}"{" data-plan-sold" if plan["to"] == "signup" else ""}><p class="offer-tag">{plan["name"]}</p>'
+        f'<h3>{plan["price"]}{" <small>" + plan["per"] + "</small>" if plan["per"] else ""}</h3><p>{plan["alt"]}</p>'
+        "<ul>" + "".join(f"<li>{item}</li>" for item in plan["items"]) + "</ul>"
+        '<p class="actions"><a class="button'
+        + ("" if plan.get("main") else " ghost")
+        + '" href="#contact"'
+        + (' data-app-link data-app-path="signup"' if plan["to"] == "signup" else "")
+        + f'>{plan["cta"]}</a></p>'
+        # Shown by the page script in place of the button while the founders' offer has seats left.
+        + (f'<p class="plan-wait" data-plan-wait hidden>{texts["plans_wait"]} <a href="#offer">{texts["plans_wait_link"]}</a>.</p>' if plan["to"] == "signup" else "")
+        + "</article>"
+        for plan in texts["plans"]
     )
 
     def fill(match: re.Match) -> str:

@@ -64,6 +64,18 @@ Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si s
 - Venti versioni per progetto, da confrontare e riprendere. Cestino di trenta giorni.
 - In squadra: titolare, redattore, revisore. Storia e commenti su ogni progetto.
 
+## Tre piani, tutte le funzioni
+
+Cambia solo quanti progetti salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.
+
+- Monolocale: 9 € al mese oppure 90 € all’anno. Fino a 10 progetti; Una persona; Tutte le funzioni.
+- Trilocale: 19 € al mese oppure 190 € all’anno. Fino a 300 progetti; Fino a 5 persone; Tutte le funzioni.
+- Villa: Su misura per studi, negozi e squadre con tanti progetti. Progetti senza limite; Persone senza limite; Condizioni e fattura concordate.
+
+Ti registri e provi Monolocale per 7 giorni, senza carta. Monolocale e Trilocale li compri sulla pagina di Stripe, che vende e fattura: prima di pagare vedi il totale con l’IVA. Rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi progetti e scarichi pianta, elenchi e PDF.
+
+Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.
+
 ## Le verifiche aiutano. Il progetto è tuo.
 
 Le verifiche di TAD sono indicative: aiutano a non dimenticare nulla mentre si scrive, lavorano sulle misure che inserisci e non sostituiscono un rilievo, un progettista né le verifiche previste dalle norme edilizie, di sicurezza e di accessibilità.
@@ -105,6 +117,10 @@ PDF su fogli A4 con cartiglio, SVG per la pianta, CSV per gli elenchi di stanze,
 ### Chi riceve il progetto deve registrarsi per vederlo?
 
 No. Mandi un collegamento in sola lettura: chi lo apre vede e stampa il progetto senza account, e non vede il tuo testo.
+
+### Quanto costa?
+
+Monolocale costa 9 € al mese o 90 € all’anno, Trilocale 19 € al mese o 190 € all’anno, più IVA: cambiano solo quanti progetti salvi e quante persone lavorano con te. I primi 7 giorni sono di prova, senza carta. Paghi sulla pagina di Stripe e disdici quando vuoi.
 
 ### Dove stanno i miei dati?
 
@@ -170,6 +186,18 @@ Su server in Italia. I testi dei progetti restano tuoi: li esporti e li cancelli
 - Twenty versions per project, to compare and take back. A thirty-day bin.
 - As a team: owner, editor, reviewer. History and comments on every project.
 
+## Three plans, every feature
+
+Only how many projects you save and how many people work with you changes. Prices exclude VAT.
+
+- Studio flat: €9 a month or €90 a year. Up to 10 projects; One person; Every feature.
+- Three-room flat: €19 a month or €190 a year. Up to 300 projects; Up to 5 people; Every feature.
+- Villa: Tailored for studios, shops and teams with many projects. No limit on projects; No limit on people; Terms and invoice agreed with you.
+
+You sign up and try Studio flat for 7 days, no card asked. Studio flat and Three-room flat are bought on Stripe’s page, which sells and invoices: before paying you see the total with VAT. Automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your projects and download plan, lists and PDF.
+
+Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.
+
 ## The checks help. The design is yours.
 
 TAD's checks are indicative: they help not to forget anything while writing, they work on the sizes you enter and replace neither a survey, nor a designer, nor the verifications required by building, safety and accessibility rules.
@@ -211,6 +239,10 @@ PDF on A4 sheets with title block, SVG for the plan, CSV for the lists of rooms,
 ### Does whoever receives the project have to sign up to see it?
 
 No. You send a read-only link: whoever opens it sees and prints the project with no account, and does not see your text.
+
+### How much does it cost?
+
+Studio flat costs €9 a month or €90 a year, Three-room flat €19 a month or €190 a year, plus VAT: only how many projects you save and how many people work with you changes. The first 7 days are a trial, no card asked. You pay on Stripe’s page and cancel whenever you like.
 
 ### Where is my data?
 

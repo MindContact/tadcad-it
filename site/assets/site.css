@@ -678,6 +678,71 @@ dialog button {
   margin: 0;
 }
 
+/* The plans, side by side: what each costs and holds. */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin: 1.6rem 0 1rem;
+}
+
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+.plan-card.main {
+  border-color: var(--accent);
+}
+
+.plan-card h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.plan-card h3 small {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.plan-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.plan-card ul {
+  flex: 1;
+  margin: 1.1rem 0 1.3rem;
+  padding-left: 1.1rem;
+}
+
+.plan-card li {
+  margin: 0.25rem 0;
+}
+
+/* Not on sale yet: readable, plainly not the thing to click. */
+.plan-card.off {
+  border-color: var(--line);
+  opacity: 0.6;
+}
+
+/* The button row is a flex box: the attribute alone would not hide it. */
+.plan-card .actions[hidden] {
+  display: none;
+}
+
+.plan-card .plan-wait {
+  font-size: 0.9rem;
+}
+
 /* What one text gives: the list of documents beside a real front view. */
 .outputs {
   display: grid;

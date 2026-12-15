@@ -46,6 +46,15 @@ if (api) {
       // Invitations start when the founder seats are all taken: the app says when.
       const part = offer.referral.active ? 'referral' : 'founders';
       document.querySelector(`[data-offer-part="${part}"]`).hidden = false;
+      // While founder seats are left the plans that are bought are not on sale: whoever signs up
+      // is a founder. Their cards stay to be read, without the button; the one asked by writing stays as it is.
+      if (part === 'founders') {
+        for (const card of document.querySelectorAll('[data-plan-sold]')) {
+          card.classList.add('off');
+          card.querySelector('.actions').hidden = true;
+          card.querySelector('[data-plan-wait]').hidden = false;
+        }
+      }
       for (const el of document.querySelectorAll('[data-offer]')) el.hidden = false;
     })
     // The app not answering is not the visitor's problem: the page stays as it is, without the offer.
