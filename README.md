@@ -7,8 +7,8 @@ private project and answers at `tadcad.app`.
 
 ## Status
 
-Published at every push to `main` (`.github/workflows/pages.yml`). Sign-ups in the app are closed
-for now: the "open the editor" buttons lead to its sign-in page. The copy (`texts.json`) is a
+Published at every push to `main` (`.github/workflows/pages.yml`). Sign-ups in the app are open
+since 2026-12-15, with the founders' offer, which the page reads from the app's `/promo`. The copy (`texts.json`) is a
 proposal still to be reviewed.
 
 ## Build and check
